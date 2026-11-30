@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "Mon Nov 30, 2026 9:05 AM ET",
+  "lastUpdated": "Mon Nov 30, 2026 9:31 AM ET",
   "deskName": "K's AI Trading Desk",
   "tickers": [
     {
@@ -29,7 +29,7 @@
       "id": "scanner",
       "name": "Scanner",
       "role": "Scans for big-gap fades (XIU active; SOFI, HXT testing)",
-      "status": "XIU 0.601 (paper), HXT 1.046, SOFI 0.598; pre-open all under trigger",
+      "status": "XIU -0.05/0.601, HXT +0.17/1.046, SOFI -0.035/0.598; 0 orders",
       "pnlToday": 0,
       "pnlWeek": 0.0,
       "pnlAllTime": 0.0,
@@ -37,16 +37,16 @@
       "tradesWeek": 0,
       "tradesAllTime": 0,
       "activity": {
-        "now": "Gap triggers set; open 9:30",
-        "detail": "XIU 0.601 (paper), HXT 1.046, SOFI 0.598; pre-open all under trigger",
-        "since": "2026-11-30T09:05:22-05:00",
-        "state": "waiting",
+        "now": "0 gap triggers at open",
+        "detail": "XIU -0.05/0.601, HXT +0.17/1.046, SOFI -0.035/0.598; 0 orders",
+        "since": "2026-11-30T09:31:32-05:00",
+        "state": "done",
         "log": [
-          "10:21 gap fade: done, 0 trades",
           "16:50 EOD review done",
-          "09:10 ATR14 from Questrade 1d bars"
+          "09:10 ATR14 from Questrade 1d bars",
+          "09:31 open check: no trigger"
         ],
-        "next": "Open check 9:30"
+        "next": "Tomorrow 9:00 pre-mkt"
       }
     },
     {
@@ -128,7 +128,7 @@
       "id": "kiwi",
       "name": "Kiwi",
       "role": "Head of desk. Leads: sends each valid order to Questrade; K approves it in the app.",
-      "status": "Mood volatile; 10 names on watch; BP 106.77 CAD",
+      "status": "No gap fade at the open; 10 names on watch for the intraday routine",
       "pnlToday": 0,
       "pnlWeek": 0,
       "pnlAllTime": 0,
@@ -136,16 +136,16 @@
       "tradesWeek": 0,
       "tradesAllTime": 0,
       "activity": {
-        "now": "Pre-market set; open 9:30",
-        "detail": "Mood volatile; 10 names on watch; BP 106.77 CAD",
-        "since": "2026-11-30T09:05:22-05:00",
-        "state": "working",
+        "now": "Open: 0 orders",
+        "detail": "No gap fade at the open; 10 names on watch for the intraday routine",
+        "since": "2026-11-30T09:31:32-05:00",
+        "state": "done",
         "log": [
-          "11:56 run: 0 orders",
           "16:50 daily review",
-          "09:12 pre-market scan done"
+          "09:12 pre-market scan done",
+          "09:33 open check done"
         ],
-        "next": "Open check 9:30"
+        "next": "Intraday 9:45"
       }
     },
     {
@@ -245,7 +245,7 @@
     "projected": 0,
     "projectedNet": 0,
     "maxLossNet": 0,
-    "status": "Mon Nov 30 pre-market: no gap-fade trigger pre-open (XIU -0.34/0.601, HXT -0.19/1.046, SOFI -0.06/0.598). Open check at 9:30 ET.",
+    "status": "Mon Nov 30 open: no gap-fade trigger (XIU 52.14 -0.05/0.601, HXT 94.35 +0.17/1.046, SOFI 13.34 -0.035/0.598); 0 desk orders. Intraday routine watches News/ORB/QQQ from 9:45.",
     "condition": "Buying power is 106.77 CAD combined (down from 2,326.79), so any real order is capped to a few shares. Shorts stay paper until K accepts the Questrade borrow agreement. ORB, Whale QQQ and XIU gap fade are paper; SIP ORB retired."
   },
   "watching": [
@@ -436,6 +436,10 @@
     }
   ],
   "deskLog": [
+    {
+      "date": "Nov 30",
+      "text": "9:30 open: no gap fades (XIU open 52.14 -0.05 vs 0.601, HXT 94.35 +0.17 vs 1.046, SOFI 13.34 -0.035 vs 0.598); 0 orders sent. XIU's 51.85 pre-open indication did not hold."
+    },
     {
       "date": "Nov 30",
       "text": "Pre-market: mood volatile (SPY rv10 34.77% vs 11.41% median); US futures up on AI/memory rebound (Nasdaq 100 +0.9-1.1%), TSX futures +0.2%. Gap triggers XIU 0.601, HXT 1.046, SOFI 0.598; pre-open XIU -0.34, HXT -0.19, SOFI -0.06 (all under). Account 0944: equity 110.58 CAD combined, buying power 106.77 CAD (CAD cash 280.00 vs 2,500.00 Friday, unexplained by posted activity). News watch: TSLA, SMMT, MCHP longs, KNTK short (paper); ORB paper MU, SNDK; whale QQQ paper. No bot paused."
@@ -851,12 +855,12 @@
     {
       "date": "2026-11-30",
       "ticker": "XIU.TO",
-      "status": "watching",
+      "status": "skipped",
       "closeBy": "16:00",
       "addedAt": "2026-11-30T09:05:01-05:00",
       "strategy": "Big-gap fade 0.75xATR14",
       "bot": "scanner",
-      "reason": "ATR14 0.801, trigger 0.601 vs prior close 52.19: buy at open <= 51.59, short at open >= 52.79. Pre-open indication 51.85 (-0.34), no trigger yet. Target = prior close, stop = one gap beyond entry. Paper only.",
+      "reason": "ATR14 0.801, trigger 0.601 vs prior close 52.19: buy at open <= 51.59, short at open >= 52.79. Pre-open indication 51.85 (-0.34), no trigger yet. Target = prior close, stop = one gap beyond entry. Paper only. Open 52.14 (-0.05 vs 52.19): no trigger, 0 orders.",
       "trigger": 51.59,
       "notBefore": "09:30",
       "testNote": "XIU paper only: walk-forward OOS +0.021R n=42 (2/5 windows)",
@@ -869,20 +873,21 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 51.85,
-      "priceTime": "2026-11-30T08:58:16-05:00",
+      "last": 52.16,
+      "priceTime": "2026-11-30T09:31:19-05:00",
       "openPnl": null,
-      "openPnlCAD": null
+      "openPnlCAD": null,
+      "statusAt": "2026-11-30T09:31:32-05:00"
     },
     {
       "date": "2026-11-30",
       "ticker": "HXT.TO",
-      "status": "watching",
+      "status": "skipped",
       "closeBy": "16:00",
       "addedAt": "2026-11-30T09:05:02-05:00",
       "strategy": "Big-gap fade 0.75xATR14",
       "bot": "scanner",
-      "reason": "ATR14 1.395, trigger 1.046 vs prior close 94.18: buy at open <= 93.13, short at open >= 95.23 (shorts paper until the borrow agreement is accepted). Pre-open indication 93.99 (-0.19), no trigger. Same group as XIU: only one.",
+      "reason": "ATR14 1.395, trigger 1.046 vs prior close 94.18: buy at open <= 93.13, short at open >= 95.23 (shorts paper until the borrow agreement is accepted). Pre-open indication 93.99 (-0.19), no trigger. Same group as XIU: only one. Open 94.35 (+0.17 vs 94.18): no trigger, 0 orders.",
       "trigger": 93.13,
       "notBefore": "09:30",
       "testNote": "walk-forward OOS +0.055R n=42 (3/5 windows); testing",
@@ -895,20 +900,21 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 93.99,
-      "priceTime": "2026-11-30T09:02:19-05:00",
+      "last": 94.21,
+      "priceTime": "2026-11-30T09:31:19-05:00",
       "openPnl": null,
-      "openPnlCAD": null
+      "openPnlCAD": null,
+      "statusAt": "2026-11-30T09:31:32-05:00"
     },
     {
       "date": "2026-11-30",
       "ticker": "SOFI",
-      "status": "watching",
+      "status": "skipped",
       "closeBy": "16:00",
       "addedAt": "2026-11-30T09:05:02-05:00",
       "strategy": "Big-gap fade 0.75xATR14",
       "bot": "scanner",
-      "reason": "ATR14 0.797, trigger 0.598 vs prior close 13.375: buy at open <= 12.78, short at open >= 13.97 (shorts paper). Pre-market 13.32 (-0.06), no trigger.",
+      "reason": "ATR14 0.797, trigger 0.598 vs prior close 13.375: buy at open <= 12.78, short at open >= 13.97 (shorts paper). Pre-market 13.32 (-0.06), no trigger. Open 13.34 (-0.035 vs 13.375): no trigger, 0 orders.",
       "trigger": 12.78,
       "notBefore": "09:30",
       "testNote": "walk-forward OOS +0.391R n=12 (5/5 windows); testing",
@@ -921,10 +927,11 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 13.32,
-      "priceTime": "2026-11-30T09:03:01-05:00",
+      "last": 13.315,
+      "priceTime": "2026-11-30T09:31:19-05:00",
       "openPnl": null,
-      "openPnlCAD": null
+      "openPnlCAD": null,
+      "statusAt": "2026-11-30T09:31:32-05:00"
     },
     {
       "date": "2026-11-30",
@@ -1109,7 +1116,7 @@
       "openPnlCAD": null
     }
   ],
-  "watchlistUpdated": "2026-11-30T09:05:02-05:00",
+  "watchlistUpdated": "2026-11-30T09:31:32-05:00",
   "scorecard": {
     "updated": "2026-11-27T17:08:40-05:00",
     "currency": "CAD",
@@ -1508,7 +1515,7 @@
   ],
   "riskBudgets": {
     "date": "2026-11-30",
-    "updated": "2026-11-30T09:03:01-05:00",
+    "updated": "2026-11-30T09:31:32-05:00",
     "bots": {
       "scanner": {
         "budget": 50,
