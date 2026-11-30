@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "Mon Nov 30, 2026 11:24 AM ET",
+  "lastUpdated": "Mon Nov 30, 2026 11:36 AM ET",
   "deskName": "K's AI Trading Desk",
   "tickers": [
     {
@@ -128,7 +128,7 @@
       "id": "kiwi",
       "name": "Kiwi",
       "role": "Head of desk. Leads: sends each valid order to Questrade; K approves it in the app.",
-      "status": "Account flat, no working orders, 0 live signals",
+      "status": "Account flat, no working orders, 0 live signals; ORB window closed 11:30",
       "pnlToday": 0,
       "pnlWeek": 0,
       "pnlAllTime": 0,
@@ -136,9 +136,9 @@
       "tradesWeek": 0,
       "tradesAllTime": 0,
       "activity": {
-        "now": "11:25 run: 0 orders",
-        "detail": "Account flat, no working orders, 0 live signals",
-        "since": "2026-11-30T11:24:45-05:00",
+        "now": "11:36 run: 0 orders",
+        "detail": "Account flat, no working orders, 0 live signals; ORB window closed 11:30",
+        "since": "2026-11-30T11:36:34-05:00",
         "state": "done",
         "log": [
           "16:50 daily review",
@@ -883,8 +883,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 52.13,
-      "priceTime": "2026-11-30T11:23:04-05:00",
+      "last": 52.09,
+      "priceTime": "2026-11-30T11:35:22-05:00",
       "openPnl": null,
       "openPnlCAD": null,
       "statusAt": "2026-11-30T09:31:32-05:00"
@@ -910,8 +910,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 94.15,
-      "priceTime": "2026-11-30T11:22:03-05:00",
+      "last": 94.08,
+      "priceTime": "2026-11-30T11:33:48-05:00",
       "openPnl": null,
       "openPnlCAD": null,
       "statusAt": "2026-11-30T09:31:32-05:00"
@@ -937,8 +937,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 13.39,
-      "priceTime": "2026-11-30T11:24:32-05:00",
+      "last": 13.435,
+      "priceTime": "2026-11-30T11:36:31-05:00",
       "openPnl": null,
       "openPnlCAD": null,
       "statusAt": "2026-11-30T09:31:32-05:00"
@@ -964,8 +964,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 407.4,
-      "priceTime": "2026-11-30T11:24:32-05:00",
+      "last": 407.17,
+      "priceTime": "2026-11-30T11:36:31-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -990,8 +990,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 20.0201,
-      "priceTime": "2026-11-30T11:24:31-05:00",
+      "last": 19.865,
+      "priceTime": "2026-11-30T11:36:32-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1016,8 +1016,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 60.985,
-      "priceTime": "2026-11-30T11:24:32-05:00",
+      "last": 60.84,
+      "priceTime": "2026-11-30T11:36:30-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1042,8 +1042,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 56.725,
-      "priceTime": "2026-11-30T11:24:28-05:00",
+      "last": 56.66,
+      "priceTime": "2026-11-30T11:36:31-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1068,8 +1068,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 691.1288,
-      "priceTime": "2026-11-30T11:24:32-05:00",
+      "last": 689.45,
+      "priceTime": "2026-11-30T11:36:32-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1094,8 +1094,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 90.275,
-      "priceTime": "2026-11-30T11:24:32-05:00",
+      "last": 88.945,
+      "priceTime": "2026-11-30T11:36:32-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1120,13 +1120,13 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 657.91,
-      "priceTime": "2026-11-30T11:24:32-05:00",
+      "last": 656.52,
+      "priceTime": "2026-11-30T11:36:32-05:00",
       "openPnl": null,
       "openPnlCAD": null
     }
   ],
-  "watchlistUpdated": "2026-11-30T11:24:51-05:00",
+  "watchlistUpdated": "2026-11-30T11:36:41-05:00",
   "scorecard": {
     "updated": "2026-11-27T17:08:40-05:00",
     "currency": "CAD",
@@ -1525,7 +1525,7 @@
   ],
   "riskBudgets": {
     "date": "2026-11-30",
-    "updated": "2026-11-30T11:24:32-05:00",
+    "updated": "2026-11-30T11:36:31-05:00",
     "bots": {
       "scanner": {
         "budget": 50,
