@@ -3862,21 +3862,21 @@
       },
       "result": {
         "outcome": "time",
-        "exit": 413.4,
-        "gross": -16.1,
+        "exit": 413.46,
+        "gross": -16.22,
         "fees": {
           "commission": 0.0,
           "ecn": 0.0,
           "sec": 0.0167,
           "fx": 0.24,
-          "total": 0.2582
+          "total": 0.26
         },
-        "net": -16.36,
-        "grossR": -0.794,
-        "netR": -0.807,
-        "netCAD": -23.39,
+        "net": -16.48,
+        "grossR": -0.8,
+        "netR": -0.813,
+        "netCAD": -23.56,
         "entryUsed": 405.35,
-        "resolvedAt": "2026-11-30T15:20:30-05:00"
+        "resolvedAt": "2026-11-30T16:50:09-05:00"
       },
       "taken": "no",
       "realPnl": null,
@@ -3938,21 +3938,21 @@
       },
       "result": {
         "outcome": "time",
-        "exit": 19.78,
-        "gross": 23.7,
+        "exit": 20.4,
+        "gross": 31.76,
         "fees": {
           "commission": 0.0,
           "ecn": 0.0,
-          "sec": 0.0053,
-          "fx": 0.36,
-          "total": 0.3609
+          "sec": 0.0055,
+          "fx": 0.48,
+          "total": 0.4819
         },
-        "net": 23.34,
-        "grossR": 0.912,
-        "netR": 0.898,
-        "netCAD": 33.38,
+        "net": 31.28,
+        "grossR": 1.222,
+        "netR": 1.203,
+        "netCAD": 44.73,
         "entryUsed": 17.9566,
-        "resolvedAt": "2026-11-30T15:20:30-05:00"
+        "resolvedAt": "2026-11-30T16:50:09-05:00"
       },
       "taken": "no",
       "realPnl": null,
