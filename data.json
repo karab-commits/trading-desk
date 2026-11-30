@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "Mon Nov 30, 2026 10:01 AM ET",
+  "lastUpdated": "Mon Nov 30, 2026 10:16 AM ET",
   "deskName": "K's AI Trading Desk",
   "tickers": [
     {
@@ -128,7 +128,7 @@
       "id": "kiwi",
       "name": "Kiwi",
       "role": "Head of desk. Leads: sends each valid order to Questrade; K approves it in the app.",
-      "status": "Account flat, no working orders; 2 paper ideas logged, 0 live signals",
+      "status": "Account flat, no working orders, 0 live signals",
       "pnlToday": 0,
       "pnlWeek": 0,
       "pnlAllTime": 0,
@@ -136,9 +136,9 @@
       "tradesWeek": 0,
       "tradesAllTime": 0,
       "activity": {
-        "now": "10:00 run: 0 orders",
-        "detail": "Account flat, no working orders; 2 paper ideas logged, 0 live signals",
-        "since": "2026-11-30T10:00:57-05:00",
+        "now": "10:15 run: 0 orders",
+        "detail": "Account flat, no working orders, 0 live signals",
+        "since": "2026-11-30T10:16:13-05:00",
         "state": "done",
         "log": [
           "16:50 daily review",
@@ -152,7 +152,7 @@
       "id": "quant",
       "name": "Quant Lab",
       "role": "Trades the 15-min ORB (paper again from Nov 24: long side negative OOS/live; shorts need the borrow agreement) and the Stocks-in-play ORB (paper); VWAP reclaim/loss is paper-only (retired); runs walk-forward tests",
-      "status": "ORB: no valid break (AAPL down-break failed trend filter). Stocks-in-play paper: TSLA short 406.86, SMMT long 18.30 (retired, not sent)",
+      "status": "Down-breaks in SPY, QQQ, QQC.TO, AAPL, META all fail the trend filter (opened above prior close). Stocks-in-play already at 2/day (TSLA, SMMT paper)",
       "pnlToday": 0,
       "pnlWeek": 0.0,
       "pnlAllTime": -24.61,
@@ -160,15 +160,15 @@
       "tradesWeek": 0,
       "tradesAllTime": 2,
       "activity": {
-        "now": "ORB scan 15 names: 2 paper",
-        "detail": "ORB: no valid break (AAPL down-break failed trend filter). Stocks-in-play paper: TSLA short 406.86, SMMT long 18.30 (retired, not sent)",
-        "since": "2026-11-30T10:00:53-05:00",
+        "now": "10:15 ORB scan: 0 signals",
+        "detail": "Down-breaks in SPY, QQQ, QQC.TO, AAPL, META all fail the trend filter (opened above prior close). Stocks-in-play already at 2/day (TSLA, SMMT paper)",
+        "since": "2026-11-30T10:16:12-05:00",
         "state": "working",
         "next": "ORB scan 9:45",
         "log": [
-          "11:56 SIP: no new signal",
           "16:50 walk-forward run",
-          "10:03 TSLA/SMMT SIP paper ideas logged"
+          "10:03 TSLA/SMMT SIP paper ideas logged",
+          "10:16 ORB: 5 breaks, 0 valid"
         ]
       }
     },
@@ -883,8 +883,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 52.1,
-      "priceTime": "2026-11-30T09:59:30-05:00",
+      "last": 52.11,
+      "priceTime": "2026-11-30T10:15:27-05:00",
       "openPnl": null,
       "openPnlCAD": null,
       "statusAt": "2026-11-30T09:31:32-05:00"
@@ -910,8 +910,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 94.04,
-      "priceTime": "2026-11-30T09:58:45-05:00",
+      "last": 94.22,
+      "priceTime": "2026-11-30T10:11:18-05:00",
       "openPnl": null,
       "openPnlCAD": null,
       "statusAt": "2026-11-30T09:31:32-05:00"
@@ -937,8 +937,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 13.3412,
-      "priceTime": "2026-11-30T09:59:35-05:00",
+      "last": 13.25,
+      "priceTime": "2026-11-30T10:15:34-05:00",
       "openPnl": null,
       "openPnlCAD": null,
       "statusAt": "2026-11-30T09:31:32-05:00"
@@ -964,8 +964,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 405.35,
-      "priceTime": "2026-11-30T09:59:35-05:00",
+      "last": 407.94,
+      "priceTime": "2026-11-30T10:15:37-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -990,8 +990,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 17.9566,
-      "priceTime": "2026-11-30T09:59:35-05:00",
+      "last": 18.57,
+      "priceTime": "2026-11-30T10:15:37-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1016,8 +1016,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 61.5,
-      "priceTime": "2026-11-30T09:59:34-05:00",
+      "last": 60.75,
+      "priceTime": "2026-11-30T10:15:35-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1042,8 +1042,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 56.455,
-      "priceTime": "2026-11-30T09:59:34-05:00",
+      "last": 56.385,
+      "priceTime": "2026-11-30T10:15:35-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1068,8 +1068,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 689.265,
-      "priceTime": "2026-11-30T09:59:35-05:00",
+      "last": 686.38,
+      "priceTime": "2026-11-30T10:15:37-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1094,8 +1094,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 90.5141,
-      "priceTime": "2026-11-30T09:59:35-05:00",
+      "last": 89.35,
+      "priceTime": "2026-11-30T10:15:37-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1120,13 +1120,13 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 655.5,
-      "priceTime": "2026-11-30T09:59:35-05:00",
+      "last": 654.0005,
+      "priceTime": "2026-11-30T10:15:37-05:00",
       "openPnl": null,
       "openPnlCAD": null
     }
   ],
-  "watchlistUpdated": "2026-11-30T10:01:15-05:00",
+  "watchlistUpdated": "2026-11-30T10:16:33-05:00",
   "scorecard": {
     "updated": "2026-11-27T17:08:40-05:00",
     "currency": "CAD",
@@ -1525,7 +1525,7 @@
   ],
   "riskBudgets": {
     "date": "2026-11-30",
-    "updated": "2026-11-30T10:00:32-05:00",
+    "updated": "2026-11-30T10:15:37-05:00",
     "bots": {
       "scanner": {
         "budget": 50,
