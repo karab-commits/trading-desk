@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "Mon Nov 30, 2026 9:45 AM ET",
+  "lastUpdated": "Mon Nov 30, 2026 10:01 AM ET",
   "deskName": "K's AI Trading Desk",
   "tickers": [
     {
@@ -29,7 +29,7 @@
       "id": "scanner",
       "name": "Scanner",
       "role": "Scans for big-gap fades (XIU active; SOFI, HXT testing)",
-      "status": "XIU -0.05/0.601, HXT +0.17/1.046, SOFI -0.035/0.598; 0 orders",
+      "status": "XIU -0.05, HXT +0.17, SOFI no gap trigger at the open; window closes 10:15",
       "pnlToday": 0,
       "pnlWeek": 0.0,
       "pnlAllTime": 0.0,
@@ -37,10 +37,10 @@
       "tradesWeek": 0,
       "tradesAllTime": 0,
       "activity": {
-        "now": "0 gap triggers at open",
-        "detail": "XIU -0.05/0.601, HXT +0.17/1.046, SOFI -0.035/0.598; 0 orders",
-        "since": "2026-11-30T09:31:32-05:00",
-        "state": "done",
+        "now": "Gap fade: no trigger today",
+        "detail": "XIU -0.05, HXT +0.17, SOFI no gap trigger at the open; window closes 10:15",
+        "since": "2026-11-30T10:00:55-05:00",
+        "state": "idle",
         "log": [
           "16:50 EOD review done",
           "09:10 ATR14 from Questrade 1d bars",
@@ -53,7 +53,7 @@
       "id": "news",
       "name": "News Desk",
       "role": "Trades fresh news-catalyst momentum · devil's-advocate debate before every entry (veto only)",
-      "status": "TSLA (SpaceX merger report), SMMT (Ph3 win), MCHP (spin-off), KNTK (Targa deal, short=paper)",
+      "status": "TSLA, SMMT, MCHP, KNTK headlines are pre-market (older than 60 min); no fresh catalyst signal",
       "pnlToday": 0,
       "pnlWeek": 0.0,
       "pnlAllTime": 0.0,
@@ -61,10 +61,10 @@
       "tradesWeek": 0,
       "tradesAllTime": 0,
       "activity": {
-        "now": "4 catalysts on watch",
-        "detail": "TSLA (SpaceX merger report), SMMT (Ph3 win), MCHP (spin-off), KNTK (Targa deal, short=paper)",
-        "since": "2026-11-30T09:05:22-05:00",
-        "state": "done",
+        "now": "No live news signal",
+        "detail": "TSLA, SMMT, MCHP, KNTK headlines are pre-market (older than 60 min); no fresh catalyst signal",
+        "since": "2026-11-30T10:00:56-05:00",
+        "state": "idle",
         "log": [
           "11:56 news: 0 signals",
           "16:50 EOD review done",
@@ -101,25 +101,25 @@
       "id": "risk",
       "name": "Risk Manager",
       "role": "Runs risk_check.py before every order: per-bot budgets, auto-pauses, one bet per correlation group",
-      "status": "risk_check --update: 0/4 open, 0.00/150; mood volatile",
+      "status": "TSLA, SMMT Stocks-in-play ORB blocked (retired, paper). Desk 0/150 used, 0/4 open",
       "pnlToday": 0,
       "pnlWeek": 0.0,
       "pnlAllTime": 0.0,
       "tradesToday": 0,
       "tradesWeek": 0,
       "tradesAllTime": 0,
-      "rejectedToday": 0,
+      "rejectedToday": 2,
       "rejectedWeek": 10,
       "rejectedAllTime": 25,
       "activity": {
-        "now": "0/150 used; none paused",
-        "detail": "risk_check --update: 0/4 open, 0.00/150; mood volatile",
-        "since": "2026-11-30T09:05:22-05:00",
+        "now": "2 BLOCK: paper-only",
+        "detail": "TSLA, SMMT Stocks-in-play ORB blocked (retired, paper). Desk 0/150 used, 0/4 open",
+        "since": "2026-11-30T10:00:53-05:00",
         "state": "done",
         "log": [
-          "10:26 XIU paper no longer counts as risk",
           "10:07 BLOCK MRVL, LITE (paper)",
-          "16:50 risk update"
+          "16:50 risk update",
+          "10:03 blocked TSLA, SMMT (paper-only)"
         ],
         "next": "Checks at open"
       }
@@ -128,7 +128,7 @@
       "id": "kiwi",
       "name": "Kiwi",
       "role": "Head of desk. Leads: sends each valid order to Questrade; K approves it in the app.",
-      "status": "No gap fade at the open; 10 names on watch for the intraday routine",
+      "status": "Account flat, no working orders; 2 paper ideas logged, 0 live signals",
       "pnlToday": 0,
       "pnlWeek": 0,
       "pnlAllTime": 0,
@@ -136,9 +136,9 @@
       "tradesWeek": 0,
       "tradesAllTime": 0,
       "activity": {
-        "now": "Open: 0 orders",
-        "detail": "No gap fade at the open; 10 names on watch for the intraday routine",
-        "since": "2026-11-30T09:31:32-05:00",
+        "now": "10:00 run: 0 orders",
+        "detail": "Account flat, no working orders; 2 paper ideas logged, 0 live signals",
+        "since": "2026-11-30T10:00:57-05:00",
         "state": "done",
         "log": [
           "16:50 daily review",
@@ -152,7 +152,7 @@
       "id": "quant",
       "name": "Quant Lab",
       "role": "Trades the 15-min ORB (paper again from Nov 24: long side negative OOS/live; shorts need the borrow agreement) and the Stocks-in-play ORB (paper); VWAP reclaim/loss is paper-only (retired); runs walk-forward tests",
-      "status": "Memory rally names paper-tracked; SIP ORB retired Nov 27",
+      "status": "ORB: no valid break (AAPL down-break failed trend filter). Stocks-in-play paper: TSLA short 406.86, SMMT long 18.30 (retired, not sent)",
       "pnlToday": 0,
       "pnlWeek": 0.0,
       "pnlAllTime": -24.61,
@@ -160,15 +160,15 @@
       "tradesWeek": 0,
       "tradesAllTime": 2,
       "activity": {
-        "now": "ORB paper: MU, SNDK",
-        "detail": "Memory rally names paper-tracked; SIP ORB retired Nov 27",
-        "since": "2026-11-30T09:05:22-05:00",
-        "state": "idle",
+        "now": "ORB scan 15 names: 2 paper",
+        "detail": "ORB: no valid break (AAPL down-break failed trend filter). Stocks-in-play paper: TSLA short 406.86, SMMT long 18.30 (retired, not sent)",
+        "since": "2026-11-30T10:00:53-05:00",
+        "state": "working",
         "next": "ORB scan 9:45",
         "log": [
-          "11:42 SIP: no new signal",
           "11:56 SIP: no new signal",
-          "16:50 walk-forward run"
+          "16:50 walk-forward run",
+          "10:03 TSLA/SMMT SIP paper ideas logged"
         ]
       }
     },
@@ -667,9 +667,9 @@
     "daysRunning": 15
   },
   "pnlToday": {
-    "realized": 0,
-    "unrealized": 0,
-    "total": 0,
+    "realized": 0.0,
+    "unrealized": 0.0,
+    "total": 0.0,
     "trades": 0
   },
   "pnlWeek": {
@@ -726,8 +726,8 @@
   "paper": {
     "currency": "CAD",
     "basis": "net of fees, resolved ideas only",
-    "updated": "2026-11-27T17:08:40-05:00",
-    "ideasLogged": 49,
+    "updated": "2026-11-30T10:00:28-05:00",
+    "ideasLogged": 51,
     "byDate": {
       "2026-11-02": {
         "net": 75.71,
@@ -848,6 +848,16 @@
         "wins": 0,
         "real": 0.0,
         "taken": 0
+      },
+      "2026-11-30": {
+        "net": 0.0,
+        "ideas": 2,
+        "resolved": 0,
+        "open": 2,
+        "filled": 0,
+        "wins": 0,
+        "real": 0.0,
+        "taken": 0
       }
     }
   },
@@ -873,8 +883,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 52.13,
-      "priceTime": "2026-11-30T09:44:32-05:00",
+      "last": 52.1,
+      "priceTime": "2026-11-30T09:59:30-05:00",
       "openPnl": null,
       "openPnlCAD": null,
       "statusAt": "2026-11-30T09:31:32-05:00"
@@ -900,8 +910,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 94.18,
-      "priceTime": "2026-11-30T09:44:43-05:00",
+      "last": 94.04,
+      "priceTime": "2026-11-30T09:58:45-05:00",
       "openPnl": null,
       "openPnlCAD": null,
       "statusAt": "2026-11-30T09:31:32-05:00"
@@ -927,8 +937,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 13.43,
-      "priceTime": "2026-11-30T09:44:43-05:00",
+      "last": 13.3412,
+      "priceTime": "2026-11-30T09:59:35-05:00",
       "openPnl": null,
       "openPnlCAD": null,
       "statusAt": "2026-11-30T09:31:32-05:00"
@@ -954,8 +964,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 409.595,
-      "priceTime": "2026-11-30T09:44:43-05:00",
+      "last": 405.35,
+      "priceTime": "2026-11-30T09:59:35-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -980,8 +990,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 17.655,
-      "priceTime": "2026-11-30T09:44:42-05:00",
+      "last": 17.9566,
+      "priceTime": "2026-11-30T09:59:35-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1006,8 +1016,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 60.955,
-      "priceTime": "2026-11-30T09:44:41-05:00",
+      "last": 61.5,
+      "priceTime": "2026-11-30T09:59:34-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1032,8 +1042,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 56.6,
-      "priceTime": "2026-11-30T09:44:41-05:00",
+      "last": 56.455,
+      "priceTime": "2026-11-30T09:59:34-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1058,8 +1068,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 685.82,
-      "priceTime": "2026-11-30T09:44:43-05:00",
+      "last": 689.265,
+      "priceTime": "2026-11-30T09:59:35-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1084,8 +1094,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 93.09,
-      "priceTime": "2026-11-30T09:44:43-05:00",
+      "last": 90.5141,
+      "priceTime": "2026-11-30T09:59:35-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1110,13 +1120,13 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 655.96,
-      "priceTime": "2026-11-30T09:44:43-05:00",
+      "last": 655.5,
+      "priceTime": "2026-11-30T09:59:35-05:00",
       "openPnl": null,
       "openPnlCAD": null
     }
   ],
-  "watchlistUpdated": "2026-11-30T09:45:02-05:00",
+  "watchlistUpdated": "2026-11-30T10:01:15-05:00",
   "scorecard": {
     "updated": "2026-11-27T17:08:40-05:00",
     "currency": "CAD",
@@ -1515,7 +1525,7 @@
   ],
   "riskBudgets": {
     "date": "2026-11-30",
-    "updated": "2026-11-30T09:31:32-05:00",
+    "updated": "2026-11-30T10:00:32-05:00",
     "bots": {
       "scanner": {
         "budget": 50,

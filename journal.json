@@ -3805,6 +3805,124 @@
       "taken": "no",
       "realPnl": null,
       "realPnlCAD": null
+    },
+    {
+      "id": "2026-11-30-TSLA-1",
+      "date": "2026-11-30",
+      "session": "adhoc",
+      "ticker": "TSLA",
+      "side": "short",
+      "entry": 406.86,
+      "stop": 417.0,
+      "target": 386.58,
+      "shares": 2,
+      "strategy": "Stocks-in-play ORB",
+      "bot": "quant",
+      "currency": "USD",
+      "note": "First 15-min candle red (open 415.02, short only); 9:55-10:00 bar closed 405.20 below OR low 406.86; logged ~10:03 ET. Catalyst: WSJ Tesla-SpaceX merger report (pre-market, <=12h). Paper only (retired). Scout: whale.",
+      "loggedAt": "2026-11-30T10:00:28-05:00",
+      "loggedLate": true,
+      "loggedPrice": 405.35,
+      "plan": {
+        "riskGross": 20.28,
+        "rewardGross": 40.56,
+        "rr": 2.0,
+        "feesAtTarget": {
+          "commission": 0.0,
+          "ecn": 0.0,
+          "sec": 0.0168,
+          "fx": 0.61,
+          "total": 0.6252
+        },
+        "feesAtStop": {
+          "commission": 0.0,
+          "ecn": 0.0,
+          "sec": 0.0168,
+          "fx": 0.3,
+          "total": 0.321
+        },
+        "netProfitAtTarget": 39.93,
+        "netLossAtStop": -20.6,
+        "rrNet": 1.94,
+        "netProfitAtTargetCAD": 57.1,
+        "netLossAtStopCAD": -29.46
+      },
+      "mode": "paper",
+      "paperReason": "paper-only: retired (Stocks-in-play ORB)",
+      "regime": "volatile",
+      "regimeDetail": {
+        "spy_rv10": 34.77,
+        "median": 11.41,
+        "asOfClose": "2026-11-27",
+        "stale": false
+      },
+      "feesSource": {
+        "url": "https://www.questrade.com/pricing/self-directed-commissions-plans-fees/transaction",
+        "checked": "2026-11-02"
+      },
+      "result": null,
+      "taken": "no",
+      "realPnl": null,
+      "realPnlCAD": null
+    },
+    {
+      "id": "2026-11-30-SMMT-1",
+      "date": "2026-11-30",
+      "session": "adhoc",
+      "ticker": "SMMT",
+      "side": "long",
+      "entry": 18.3,
+      "stop": 16.3,
+      "target": 22.3,
+      "shares": 13,
+      "strategy": "Stocks-in-play ORB",
+      "bot": "quant",
+      "currency": "USD",
+      "note": "First 15-min candle green (open 17.12, long only); 9:55-10:00 bar closed 18.32 above OR high 18.30, now back below. Catalyst: Phase III HARMONi-3 win (pre-market). Paper only (retired). Scout: whale.",
+      "loggedAt": "2026-11-30T10:00:28-05:00",
+      "loggedLate": true,
+      "loggedPrice": 17.9566,
+      "plan": {
+        "riskGross": 26.0,
+        "rewardGross": 52.0,
+        "rr": 2.0,
+        "feesAtTarget": {
+          "commission": 0.0,
+          "ecn": 0.0,
+          "sec": 0.006,
+          "fx": 0.78,
+          "total": 0.786
+        },
+        "feesAtStop": {
+          "commission": 0.0,
+          "ecn": 0.0,
+          "sec": 0.0044,
+          "fx": 0.39,
+          "total": 0.3944
+        },
+        "netProfitAtTarget": 51.21,
+        "netLossAtStop": -26.39,
+        "rrNet": 1.94,
+        "netProfitAtTargetCAD": 73.23,
+        "netLossAtStopCAD": -37.74
+      },
+      "mode": "paper",
+      "paperReason": "paper-only: retired (Stocks-in-play ORB)",
+      "regime": "volatile",
+      "regimeDetail": {
+        "spy_rv10": 34.77,
+        "median": 11.41,
+        "asOfClose": "2026-11-27",
+        "stale": false
+      },
+      "feesSource": {
+        "url": "https://www.questrade.com/pricing/self-directed-commissions-plans-fees/transaction",
+        "checked": "2026-11-02"
+      },
+      "result": null,
+      "taken": "no",
+      "realPnl": null,
+      "realPnlCAD": null
     }
   ]
 }

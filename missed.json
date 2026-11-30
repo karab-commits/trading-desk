@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-30T09:45:05-05:00",
+  "updated": "2026-11-30T10:01:17-05:00",
   "date": "2026-11-30",
   "isoWeek": "2026-W49",
   "marketOpen": true,
@@ -12,11 +12,11 @@
       "net": 0.0,
       "final": 0.0,
       "unrealized": 0.0,
-      "ideas": 0,
+      "ideas": 2,
       "scored": 0,
       "open": 0,
       "notTriggered": 0,
-      "pending": 0,
+      "pending": 2,
       "wins": 0,
       "losses": 0
     },
@@ -24,11 +24,11 @@
       "net": 0.0,
       "final": 0.0,
       "unrealized": 0.0,
-      "ideas": 0,
+      "ideas": 2,
       "scored": 0,
       "open": 0,
       "notTriggered": 0,
-      "pending": 0,
+      "pending": 2,
       "wins": 0,
       "losses": 0
     },
@@ -36,41 +36,41 @@
       "net": 129.95,
       "final": 129.95,
       "unrealized": 0.0,
-      "ideas": 47,
+      "ideas": 49,
       "scored": 43,
       "open": 0,
       "notTriggered": 4,
-      "pending": 0,
+      "pending": 2,
       "wins": 19,
       "losses": 24
     }
   },
   "byBot": {
-    "scanner": {
-      "allTime": {
-        "net": 159.72,
-        "ideas": 11,
-        "scored": 7,
-        "open": 0
-      },
+    "quant": {
       "today": {
         "net": 0.0,
-        "ideas": 0,
+        "ideas": 2,
         "scored": 0,
         "open": 0
       },
       "week": {
         "net": 0.0,
-        "ideas": 0,
+        "ideas": 2,
         "scored": 0,
+        "open": 0
+      },
+      "allTime": {
+        "net": -12.21,
+        "ideas": 32,
+        "scored": 30,
         "open": 0
       }
     },
-    "quant": {
+    "scanner": {
       "allTime": {
-        "net": -12.21,
-        "ideas": 30,
-        "scored": 30,
+        "net": 159.72,
+        "ideas": 11,
+        "scored": 7,
         "open": 0
       },
       "today": {
@@ -155,6 +155,56 @@
     }
   },
   "ideas": [
+    {
+      "id": "2026-11-30-TSLA-1",
+      "date": "2026-11-30",
+      "bot": "quant",
+      "ticker": "TSLA",
+      "side": "short",
+      "entry": 406.86,
+      "stop": 417.0,
+      "target": 386.58,
+      "shares": 2,
+      "strategy": "Stocks-in-play ORB",
+      "currency": "USD",
+      "size": 2,
+      "loggedAt": "2026-11-30T10:00:28-05:00",
+      "loggedLate": true,
+      "loggedPrice": 405.35,
+      "paperEntry": 405.35,
+      "why": "paper-only",
+      "state": "pending",
+      "outcome": null,
+      "note": "not scored yet (journal has no result; no triggered watchlist price)",
+      "exit": null,
+      "net": 0.0,
+      "netCAD": 0.0
+    },
+    {
+      "id": "2026-11-30-SMMT-1",
+      "date": "2026-11-30",
+      "bot": "quant",
+      "ticker": "SMMT",
+      "side": "long",
+      "entry": 18.3,
+      "stop": 16.3,
+      "target": 22.3,
+      "shares": 13,
+      "strategy": "Stocks-in-play ORB",
+      "currency": "USD",
+      "size": 13,
+      "loggedAt": "2026-11-30T10:00:28-05:00",
+      "loggedLate": true,
+      "loggedPrice": 17.9566,
+      "paperEntry": 17.9566,
+      "why": "paper-only",
+      "state": "pending",
+      "outcome": null,
+      "note": "not scored yet (journal has no result; no triggered watchlist price)",
+      "exit": null,
+      "net": 0.0,
+      "netCAD": 0.0
+    },
     {
       "id": "2026-11-27-MRVL-1",
       "date": "2026-11-27",

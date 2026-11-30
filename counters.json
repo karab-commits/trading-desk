@@ -1,7 +1,7 @@
 {
  "_meta": {
   "version": 1,
-  "updated": "2026-11-30T09:52:37-05:00",
+  "updated": "2026-11-30T10:01:17-05:00",
   "tz": "America/Toronto",
   "note": "Real counts only, written by count.py and the desk scripts. Top-level YYYY-MM-DD keys -> bot id -> counters. _audits holds reconstructed past totals that are NOT part of any day, the per-bot bars or the 7-day average."
  },
@@ -5000,7 +5000,7 @@
  },
  "2026-11-30": {
   "kiwi": {
-   "quotesCalls": 1,
+   "quotesCalls": 2,
    "barCalls": 1,
    "bars": 4,
    "optionCalls": 0,
@@ -5016,7 +5016,7 @@
    "fills": 0,
    "backtestVariants": 0,
    "simulatedTrades": 0,
-   "runs": 2,
+   "runs": 3,
    "symbolsQuoted": {
     "unique": [
      "XIU.TO",
@@ -5028,16 +5028,23 @@
      "KNTK",
      "MU",
      "SNDK",
-     "QQQ"
+     "QQQ",
+     "SPY",
+     "QQC.TO",
+     "AAPL",
+     "MSFT",
+     "NVDA",
+     "AMZN",
+     "META"
     ],
-    "total": 10
+    "total": 27
    },
    "headlines": {
     "items": [],
     "count": 0,
     "seen": []
    },
-   "lastRun": "2026-11-30T09:45:06-05:00"
+   "lastRun": "2026-11-30T10:01:17-05:00"
   },
   "scanner": {
    "quotesCalls": 2,
@@ -5208,16 +5215,16 @@
   },
   "quant": {
    "quotesCalls": 0,
-   "barCalls": 0,
-   "bars": 0,
+   "barCalls": 15,
+   "bars": 90,
    "optionCalls": 0,
    "optionContracts": 0,
    "webSearches": 0,
    "pagesFetched": 0,
    "xSearches": 0,
    "xPosts": 0,
-   "ideasGenerated": 2,
-   "ideasLogged": 0,
+   "ideasGenerated": 4,
+   "ideasLogged": 2,
    "ideasRejected": 0,
    "ordersSent": 0,
    "fills": 0,
@@ -5233,7 +5240,11 @@
     "count": 0,
     "seen": []
    },
-   "lastRun": null
+   "lastRun": null,
+   "keys": [
+    "logged:2026-11-30-TSLA-1",
+    "logged:2026-11-30-SMMT-1"
+   ]
   },
   "options": {
    "quotesCalls": 1,
@@ -5272,6 +5283,39 @@
     "seen": []
    },
    "lastRun": "2026-11-30T09:52:37-05:00"
+  },
+  "risk": {
+   "quotesCalls": 0,
+   "barCalls": 0,
+   "bars": 0,
+   "optionCalls": 0,
+   "optionContracts": 0,
+   "webSearches": 0,
+   "pagesFetched": 0,
+   "xSearches": 0,
+   "xPosts": 0,
+   "ideasGenerated": 0,
+   "ideasLogged": 0,
+   "ideasRejected": 2,
+   "ordersSent": 0,
+   "fills": 0,
+   "backtestVariants": 0,
+   "simulatedTrades": 0,
+   "runs": 0,
+   "symbolsQuoted": {
+    "unique": [],
+    "total": 0
+   },
+   "headlines": {
+    "items": [],
+    "count": 0,
+    "seen": []
+   },
+   "lastRun": null,
+   "keys": [
+    "rejected:2026-11-30-TSLA-1",
+    "rejected:2026-11-30-SMMT-1"
+   ]
   }
  }
 }
