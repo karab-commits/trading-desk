@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-30T15:06:32-05:00",
+  "updated": "2026-11-30T15:20:35-05:00",
   "date": "2026-11-30",
   "isoWeek": "2026-W49",
   "marketOpen": true,
@@ -9,60 +9,60 @@
   "usdcad": 1.4298,
   "totals": {
     "today": {
-      "net": 0.0,
-      "final": 0.0,
+      "net": 9.99,
+      "final": 9.99,
       "unrealized": 0.0,
       "ideas": 2,
-      "scored": 0,
+      "scored": 2,
       "open": 0,
       "notTriggered": 0,
-      "pending": 2,
-      "wins": 0,
-      "losses": 0
+      "pending": 0,
+      "wins": 1,
+      "losses": 1
     },
     "week": {
-      "net": 0.0,
-      "final": 0.0,
+      "net": 9.99,
+      "final": 9.99,
       "unrealized": 0.0,
       "ideas": 2,
-      "scored": 0,
+      "scored": 2,
       "open": 0,
       "notTriggered": 0,
-      "pending": 2,
-      "wins": 0,
-      "losses": 0
+      "pending": 0,
+      "wins": 1,
+      "losses": 1
     },
     "allTime": {
-      "net": 129.95,
-      "final": 129.95,
+      "net": 139.94,
+      "final": 139.94,
       "unrealized": 0.0,
       "ideas": 49,
-      "scored": 43,
+      "scored": 45,
       "open": 0,
       "notTriggered": 4,
-      "pending": 2,
-      "wins": 19,
-      "losses": 24
+      "pending": 0,
+      "wins": 20,
+      "losses": 25
     }
   },
   "byBot": {
     "quant": {
       "today": {
-        "net": 0.0,
+        "net": 9.99,
         "ideas": 2,
-        "scored": 0,
+        "scored": 2,
         "open": 0
       },
       "week": {
-        "net": 0.0,
+        "net": 9.99,
         "ideas": 2,
-        "scored": 0,
+        "scored": 2,
         "open": 0
       },
       "allTime": {
-        "net": -12.21,
+        "net": -2.22,
         "ideas": 32,
-        "scored": 30,
+        "scored": 32,
         "open": 0
       }
     },
@@ -173,12 +173,13 @@
       "loggedPrice": 405.35,
       "paperEntry": 405.35,
       "why": "paper-only",
-      "state": "pending",
-      "outcome": null,
-      "note": "not scored yet (journal has no result; no triggered watchlist price)",
-      "exit": null,
-      "net": 0.0,
-      "netCAD": 0.0
+      "state": "final",
+      "outcome": "time",
+      "exit": 413.4,
+      "fees": 0.2582,
+      "net": -16.36,
+      "netCAD": -23.39,
+      "resolvedAt": "2026-11-30T15:20:30-05:00"
     },
     {
       "id": "2026-11-30-SMMT-1",
@@ -198,12 +199,13 @@
       "loggedPrice": 17.9566,
       "paperEntry": 17.9566,
       "why": "paper-only",
-      "state": "pending",
-      "outcome": null,
-      "note": "not scored yet (journal has no result; no triggered watchlist price)",
-      "exit": null,
-      "net": 0.0,
-      "netCAD": 0.0
+      "state": "final",
+      "outcome": "time",
+      "exit": 19.78,
+      "fees": 0.3609,
+      "net": 23.34,
+      "netCAD": 33.38,
+      "resolvedAt": "2026-11-30T15:20:30-05:00"
     },
     {
       "id": "2026-11-27-MRVL-1",
