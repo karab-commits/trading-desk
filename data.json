@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "Mon Nov 30, 2026 10:40 AM ET",
+  "lastUpdated": "Mon Nov 30, 2026 10:54 AM ET",
   "deskName": "K's AI Trading Desk",
   "tickers": [
     {
@@ -136,9 +136,9 @@
       "tradesWeek": 0,
       "tradesAllTime": 0,
       "activity": {
-        "now": "10:40 run: 0 orders",
+        "now": "10:55 run: 0 orders",
         "detail": "Account flat, no working orders, 0 live signals",
-        "since": "2026-11-30T10:40:09-05:00",
+        "since": "2026-11-30T10:53:58-05:00",
         "state": "done",
         "log": [
           "16:50 daily review",
@@ -152,7 +152,7 @@
       "id": "quant",
       "name": "Quant Lab",
       "role": "Trades the 15-min ORB (paper again from Nov 24: long side negative OOS/live; shorts need the borrow agreement) and the Stocks-in-play ORB (paper); VWAP reclaim/loss is paper-only (retired); runs walk-forward tests",
-      "status": "XIU.TO 10:25 bar closed 52.02 below OR low but volume 48.2K = 0.43x the same slot (3 cached days), under 1.5: no signal. AMZN/MSFT above OR high in the open 10:35 bar; re-check next run.",
+      "status": "AMZN (258.29) and MSFT (495.50) 10:35 bars closed above OR high, but volume 0.63x / 0.45x the same slot (2 cached days), under 1.5: no signal. XIU fails RVOL.",
       "pnlToday": 0,
       "pnlWeek": 0.0,
       "pnlAllTime": -24.61,
@@ -160,15 +160,15 @@
       "tradesWeek": 0,
       "tradesAllTime": 2,
       "activity": {
-        "now": "10:40 ORB: 0 signals",
-        "detail": "XIU.TO 10:25 bar closed 52.02 below OR low but volume 48.2K = 0.43x the same slot (3 cached days), under 1.5: no signal. AMZN/MSFT above OR high in the open 10:35 bar; re-check next run.",
-        "since": "2026-11-30T10:40:09-05:00",
+        "now": "10:55 ORB: 0 signals",
+        "detail": "AMZN (258.29) and MSFT (495.50) 10:35 bars closed above OR high, but volume 0.63x / 0.45x the same slot (2 cached days), under 1.5: no signal. XIU fails RVOL.",
+        "since": "2026-11-30T10:53:56-05:00",
         "state": "working",
-        "next": "ORB re-check 10:55",
+        "next": "ORB re-check 11:10",
         "log": [
-          "10:03 TSLA/SMMT SIP paper ideas logged",
           "10:16 ORB: 5 breaks, 0 valid",
-          "10:40 XIU ORB fails RVOL"
+          "10:40 XIU ORB fails RVOL",
+          "10:55 AMZN/MSFT ORB fail RVOL"
         ]
       }
     },
@@ -883,8 +883,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 52.05,
-      "priceTime": "2026-11-30T10:39:38-05:00",
+      "last": 52.09,
+      "priceTime": "2026-11-30T10:53:17-05:00",
       "openPnl": null,
       "openPnlCAD": null,
       "statusAt": "2026-11-30T09:31:32-05:00"
@@ -910,8 +910,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 94.03,
-      "priceTime": "2026-11-30T10:36:47-05:00",
+      "last": 94.04,
+      "priceTime": "2026-11-30T10:52:11-05:00",
       "openPnl": null,
       "openPnlCAD": null,
       "statusAt": "2026-11-30T09:31:32-05:00"
@@ -937,8 +937,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 13.215,
-      "priceTime": "2026-11-30T10:39:43-05:00",
+      "last": 13.305,
+      "priceTime": "2026-11-30T10:53:42-05:00",
       "openPnl": null,
       "openPnlCAD": null,
       "statusAt": "2026-11-30T09:31:32-05:00"
@@ -964,8 +964,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 407.85,
-      "priceTime": "2026-11-30T10:39:44-05:00",
+      "last": 407.86,
+      "priceTime": "2026-11-30T10:53:42-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -990,8 +990,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 19.31,
-      "priceTime": "2026-11-30T10:39:44-05:00",
+      "last": 19.56,
+      "priceTime": "2026-11-30T10:53:42-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1016,8 +1016,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 60.7,
-      "priceTime": "2026-11-30T10:39:43-05:00",
+      "last": 60.48,
+      "priceTime": "2026-11-30T10:53:42-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1042,8 +1042,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 56.505,
-      "priceTime": "2026-11-30T10:39:43-05:00",
+      "last": 56.56,
+      "priceTime": "2026-11-30T10:53:41-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1068,8 +1068,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 685.8,
-      "priceTime": "2026-11-30T10:39:44-05:00",
+      "last": 684.64,
+      "priceTime": "2026-11-30T10:53:42-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1094,8 +1094,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 88.34,
-      "priceTime": "2026-11-30T10:39:44-05:00",
+      "last": 88.55,
+      "priceTime": "2026-11-30T10:53:43-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1120,13 +1120,13 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 656.35,
-      "priceTime": "2026-11-30T10:39:43-05:00",
+      "last": 657.015,
+      "priceTime": "2026-11-30T10:53:42-05:00",
       "openPnl": null,
       "openPnlCAD": null
     }
   ],
-  "watchlistUpdated": "2026-11-30T10:40:20-05:00",
+  "watchlistUpdated": "2026-11-30T10:54:06-05:00",
   "scorecard": {
     "updated": "2026-11-27T17:08:40-05:00",
     "currency": "CAD",
@@ -1525,7 +1525,7 @@
   ],
   "riskBudgets": {
     "date": "2026-11-30",
-    "updated": "2026-11-30T10:39:37-05:00",
+    "updated": "2026-11-30T10:53:41-05:00",
     "bots": {
       "scanner": {
         "budget": 50,
