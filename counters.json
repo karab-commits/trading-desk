@@ -1,7 +1,7 @@
 {
  "_meta": {
   "version": 1,
-  "updated": "2026-12-01T13:06:19-05:00",
+  "updated": "2026-12-01T13:23:39-05:00",
   "tz": "America/Toronto",
   "note": "Real counts only, written by count.py and the desk scripts. Top-level YYYY-MM-DD keys -> bot id -> counters. _audits holds reconstructed past totals that are NOT part of any day, the per-bot bars or the 7-day average."
  },
@@ -5320,7 +5320,7 @@
  },
  "2026-12-01": {
   "kiwi": {
-   "quotesCalls": 15,
+   "quotesCalls": 16,
    "barCalls": 1,
    "bars": 4,
    "optionCalls": 0,
@@ -5336,7 +5336,7 @@
    "fills": 0,
    "backtestVariants": 0,
    "simulatedTrades": 0,
-   "runs": 16,
+   "runs": 17,
    "symbolsQuoted": {
     "unique": [
      "XIU.TO",
@@ -5355,14 +5355,14 @@
      "AMZN",
      "META"
     ],
-    "total": 166
+    "total": 175
    },
    "headlines": {
     "items": [],
     "count": 0,
     "seen": []
    },
-   "lastRun": "2026-12-01T13:06:19-05:00"
+   "lastRun": "2026-12-01T13:23:39-05:00"
   },
   "scanner": {
    "quotesCalls": 2,
@@ -5407,7 +5407,7 @@
    "optionContracts": 0,
    "webSearches": 4,
    "pagesFetched": 1,
-   "xSearches": 14,
+   "xSearches": 15,
    "xPosts": 64,
    "ideasGenerated": 0,
    "ideasLogged": 0,
@@ -5497,9 +5497,14 @@
       "title": "Marvell Tech Earnings in Spotlight Amid AI Growth and Lumentum Deal",
       "url": "https://x.com/i/trending/2127768538043576619",
       "time": "2026-12-01T17:12:49.000Z"
+     },
+     {
+      "title": "Alphabet Inc. stock surges 11% toward 00",
+      "url": "https://x.com/i/trending/2127828400966709540",
+      "time": "2026-12-01T18:21:34.000Z"
      }
     ],
-    "count": 13,
+    "count": 14,
     "seen": [
      "a2248fec1b65",
      "36cab2e76af8",
@@ -5513,7 +5518,8 @@
      "12efe8b4dae3",
      "f274b6d38f20",
      "ea5f400a5156",
-     "d33fdd5efa23"
+     "d33fdd5efa23",
+     "234bd0d8097f"
     ]
    },
    "lastRun": null
@@ -5558,8 +5564,8 @@
   },
   "whale": {
    "quotesCalls": 0,
-   "barCalls": 22,
-   "bars": 465,
+   "barCalls": 23,
+   "bars": 505,
    "optionCalls": 0,
    "optionContracts": 0,
    "webSearches": 0,
