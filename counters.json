@@ -1,7 +1,7 @@
 {
  "_meta": {
   "version": 1,
-  "updated": "2026-12-01T14:41:00-05:00",
+  "updated": "2026-12-01T14:51:21-05:00",
   "tz": "America/Toronto",
   "note": "Real counts only, written by count.py and the desk scripts. Top-level YYYY-MM-DD keys -> bot id -> counters. _audits holds reconstructed past totals that are NOT part of any day, the per-bot bars or the 7-day average."
  },
@@ -5320,7 +5320,7 @@
  },
  "2026-12-01": {
   "kiwi": {
-   "quotesCalls": 21,
+   "quotesCalls": 22,
    "barCalls": 1,
    "bars": 4,
    "optionCalls": 0,
@@ -5336,7 +5336,7 @@
    "fills": 0,
    "backtestVariants": 0,
    "simulatedTrades": 0,
-   "runs": 22,
+   "runs": 23,
    "symbolsQuoted": {
     "unique": [
      "XIU.TO",
@@ -5355,14 +5355,14 @@
      "AMZN",
      "META"
     ],
-    "total": 220
+    "total": 229
    },
    "headlines": {
     "items": [],
     "count": 0,
     "seen": []
    },
-   "lastRun": "2026-12-01T14:41:00-05:00"
+   "lastRun": "2026-12-01T14:51:21-05:00"
   },
   "scanner": {
    "quotesCalls": 2,
@@ -5564,8 +5564,8 @@
   },
   "whale": {
    "quotesCalls": 0,
-   "barCalls": 28,
-   "bars": 705,
+   "barCalls": 29,
+   "bars": 745,
    "optionCalls": 0,
    "optionContracts": 0,
    "webSearches": 0,
