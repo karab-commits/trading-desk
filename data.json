@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "Tue Dec 1, 2026 3:11 PM ET",
+  "lastUpdated": "Tue Dec 1, 2026 3:16 PM ET",
   "deskName": "K's AI Trading Desk",
   "tickers": [
     {
@@ -128,7 +128,7 @@
       "id": "kiwi",
       "name": "Kiwi",
       "role": "Head of desk. Leads: sends each valid order to Questrade; K approves it in the app.",
-      "status": "Account 0944: 0 positions, 0 working orders. No new signals.",
+      "status": "3:15 close-out: no open positions or working orders in 0944; no trades today.",
       "pnlToday": 0,
       "pnlWeek": 0,
       "pnlAllTime": 0,
@@ -136,16 +136,16 @@
       "tradesWeek": 0,
       "tradesAllTime": 0,
       "activity": {
-        "now": "14:51 run: no orders",
-        "detail": "Account 0944: 0 positions, 0 working orders. No new signals.",
-        "since": "2026-12-01T14:51:21-05:00",
+        "now": "Flat at close, no trades",
+        "detail": "3:15 close-out: no open positions or working orders in 0944; no trades today.",
+        "since": "2026-12-01T15:16:59-05:00",
         "state": "done",
         "log": [
           "09:12 pre-market scan done",
           "09:33 open check done",
           "16:55 daily review"
         ],
-        "next": "Next run 15:05"
+        "next": "Daily review 4:30 PM"
       }
     },
     {
@@ -184,11 +184,11 @@
       "tradesWeek": 0,
       "tradesAllTime": 0,
       "activity": {
-        "now": "2 paper ideas at 4PM mark",
+        "now": "No trades today",
         "detail": "TSLA short -16.48 USD (-0.81R), SMMT long +31.28 USD (+1.20R) re-marked at the 4:00 PM close. Real: none.",
-        "since": "2026-11-30T16:51:22-05:00",
+        "since": "2026-12-01T15:16:59-05:00",
         "state": "done",
-        "next": "Tomorrow 9:05 AM",
+        "next": "Daily review 4:30 PM",
         "log": [
           "16:55 ANT re-scored at 4 PM close",
           "16:50 journal updated",
