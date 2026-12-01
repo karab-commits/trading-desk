@@ -1,7 +1,7 @@
 {
  "_meta": {
   "version": 1,
-  "updated": "2026-12-01T11:59:18-05:00",
+  "updated": "2026-12-01T12:08:49-05:00",
   "tz": "America/Toronto",
   "note": "Real counts only, written by count.py and the desk scripts. Top-level YYYY-MM-DD keys -> bot id -> counters. _audits holds reconstructed past totals that are NOT part of any day, the per-bot bars or the 7-day average."
  },
@@ -5320,7 +5320,7 @@
  },
  "2026-12-01": {
   "kiwi": {
-   "quotesCalls": 10,
+   "quotesCalls": 11,
    "barCalls": 1,
    "bars": 4,
    "optionCalls": 0,
@@ -5336,7 +5336,7 @@
    "fills": 0,
    "backtestVariants": 0,
    "simulatedTrades": 0,
-   "runs": 11,
+   "runs": 12,
    "symbolsQuoted": {
     "unique": [
      "XIU.TO",
@@ -5355,14 +5355,14 @@
      "AMZN",
      "META"
     ],
-    "total": 121
+    "total": 130
    },
    "headlines": {
     "items": [],
     "count": 0,
     "seen": []
    },
-   "lastRun": "2026-12-01T11:59:18-05:00"
+   "lastRun": "2026-12-01T12:08:49-05:00"
   },
   "scanner": {
    "quotesCalls": 2,
@@ -5407,7 +5407,7 @@
    "optionContracts": 0,
    "webSearches": 4,
    "pagesFetched": 1,
-   "xSearches": 9,
+   "xSearches": 10,
    "xPosts": 64,
    "ideasGenerated": 0,
    "ideasLogged": 0,
@@ -5467,9 +5467,34 @@
       "title": "Why is Rubrik stock plunging today?",
       "url": "https://www.investing.com/news/stock-market-news/why-is-rubrik-stock-plunging-today-93CH-5057795",
       "time": "2026-12-01T04:27:00-05:00"
+     },
+     {
+      "title": "IREN Shares Jump 10% After Cramer Bearishness and Strong AI Results",
+      "url": "https://x.com/i/trending/2127761608105689330",
+      "time": "2026-12-01T16:21:19.000Z"
+     },
+     {
+      "title": "Rubrik Beats Earnings Expectations but Shares Drop 15% on Growth Concerns",
+      "url": "https://x.com/i/trending/2127515001091153952",
+      "time": "2026-12-01T16:46:19.000Z"
+     },
+     {
+      "title": "Bernstein Starts Palantir Coverage with 74 Target, Sees AI Platform Boom",
+      "url": "https://x.com/i/trending/2127555555925676414",
+      "time": "2026-12-01T16:20:27.000Z"
+     },
+     {
+      "title": "Trump Floats U.S. Government Stake in Nvidia",
+      "url": "https://x.com/i/trending/2127715417468916168",
+      "time": "2026-12-01T16:11:15.000Z"
+     },
+     {
+      "title": "Micron Shares Rally on AI Memory Shortage Outlook",
+      "url": "https://x.com/i/trending/2127515006183104534",
+      "time": "2026-12-01T16:47:08.000Z"
      }
     ],
-    "count": 7,
+    "count": 12,
     "seen": [
      "a2248fec1b65",
      "36cab2e76af8",
@@ -5477,7 +5502,12 @@
      "2a1815ea1793",
      "df0773707032",
      "98f2de6f22f3",
-     "779b7a247a16"
+     "779b7a247a16",
+     "03a3bc12294b",
+     "26bf5ab82219",
+     "12efe8b4dae3",
+     "f274b6d38f20",
+     "ea5f400a5156"
     ]
    },
    "lastRun": null
@@ -5522,8 +5552,8 @@
   },
   "whale": {
    "quotesCalls": 0,
-   "barCalls": 17,
-   "bars": 279,
+   "barCalls": 18,
+   "bars": 311,
    "optionCalls": 0,
    "optionContracts": 0,
    "webSearches": 0,
@@ -5551,16 +5581,16 @@
   },
   "quant": {
    "quotesCalls": 1,
-   "barCalls": 44,
-   "bars": 353,
+   "barCalls": 47,
+   "bars": 449,
    "optionCalls": 0,
    "optionContracts": 0,
    "webSearches": 0,
    "pagesFetched": 0,
    "xSearches": 0,
    "xPosts": 0,
-   "ideasGenerated": 0,
-   "ideasLogged": 0,
+   "ideasGenerated": 2,
+   "ideasLogged": 2,
    "ideasRejected": 0,
    "ordersSent": 0,
    "fills": 0,
@@ -5584,7 +5614,44 @@
     "count": 0,
     "seen": []
    },
-   "lastRun": null
+   "lastRun": null,
+   "keys": [
+    "logged:2026-12-01-CBRS-1",
+    "logged:2026-12-01-PCVX-1"
+   ]
+  },
+  "risk": {
+   "quotesCalls": 0,
+   "barCalls": 0,
+   "bars": 0,
+   "optionCalls": 0,
+   "optionContracts": 0,
+   "webSearches": 0,
+   "pagesFetched": 0,
+   "xSearches": 0,
+   "xPosts": 0,
+   "ideasGenerated": 0,
+   "ideasLogged": 0,
+   "ideasRejected": 2,
+   "ordersSent": 0,
+   "fills": 0,
+   "backtestVariants": 0,
+   "simulatedTrades": 0,
+   "runs": 0,
+   "symbolsQuoted": {
+    "unique": [],
+    "total": 0
+   },
+   "headlines": {
+    "items": [],
+    "count": 0,
+    "seen": []
+   },
+   "lastRun": null,
+   "keys": [
+    "rejected:2026-12-01-CBRS-1",
+    "rejected:2026-12-01-PCVX-1"
+   ]
   }
  }
 }

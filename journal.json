@@ -3957,6 +3957,124 @@
       "taken": "no",
       "realPnl": null,
       "realPnlCAD": null
+    },
+    {
+      "id": "2026-12-01-CBRS-1",
+      "date": "2026-12-01",
+      "session": "midday",
+      "ticker": "CBRS",
+      "side": "long",
+      "entry": 122.95,
+      "stop": 112.21,
+      "target": 144.43,
+      "shares": 2,
+      "strategy": "Stocks-in-play ORB",
+      "bot": "quant",
+      "currency": "USD",
+      "note": "OR 112.21-122.95, first 15-min candle up; 5-min close above OR high 09:55 ET @123.56; scout: Nvidia-partnership news (pre-mkt). Logged late at 12:06 ET. Paper-only strategy.",
+      "loggedAt": "2026-12-01T12:08:27-05:00",
+      "loggedLate": true,
+      "loggedPrice": 123.63,
+      "plan": {
+        "riskGross": 21.48,
+        "rewardGross": 42.96,
+        "rr": 2.0,
+        "feesAtTarget": {
+          "commission": 0.0,
+          "ecn": 0.0,
+          "sec": 0.006,
+          "fx": 0.64,
+          "total": 0.6504
+        },
+        "feesAtStop": {
+          "commission": 0.0,
+          "ecn": 0.0,
+          "sec": 0.0046,
+          "fx": 0.32,
+          "total": 0.3268
+        },
+        "netProfitAtTarget": 42.31,
+        "netLossAtStop": -21.81,
+        "rrNet": 1.94,
+        "netProfitAtTargetCAD": 60.49,
+        "netLossAtStopCAD": -31.18
+      },
+      "mode": "paper",
+      "paperReason": "paper-only: retired (Stocks-in-play ORB)",
+      "regime": "volatile",
+      "regimeDetail": {
+        "spy_rv10": 35.02,
+        "median": 11.41,
+        "asOfClose": "2026-11-30",
+        "stale": false
+      },
+      "feesSource": {
+        "url": "https://www.questrade.com/pricing/self-directed-commissions-plans-fees/transaction",
+        "checked": "2026-11-02"
+      },
+      "result": null,
+      "taken": "no",
+      "realPnl": null,
+      "realPnlCAD": null
+    },
+    {
+      "id": "2026-12-01-PCVX-1",
+      "date": "2026-12-01",
+      "session": "midday",
+      "ticker": "PCVX",
+      "side": "short",
+      "entry": 52.72,
+      "stop": 57.88,
+      "target": 42.4,
+      "shares": 4,
+      "strategy": "Stocks-in-play ORB",
+      "bot": "quant",
+      "currency": "USD",
+      "note": "OR 52.72-57.88, first 15-min candle down; 5-min close below OR low 10:05 ET @51.87; VAX-31 Ph2 data catalyst. Logged late at 12:06 ET. Paper-only strategy.",
+      "loggedAt": "2026-12-01T12:08:27-05:00",
+      "loggedLate": true,
+      "loggedPrice": 49.32,
+      "plan": {
+        "riskGross": 20.64,
+        "rewardGross": 41.28,
+        "rr": 2.0,
+        "feesAtTarget": {
+          "commission": 0.0,
+          "ecn": 0.0,
+          "sec": 0.0043,
+          "fx": 0.62,
+          "total": 0.6235
+        },
+        "feesAtStop": {
+          "commission": 0.0,
+          "ecn": 0.0,
+          "sec": 0.0043,
+          "fx": 0.31,
+          "total": 0.3139
+        },
+        "netProfitAtTarget": 40.66,
+        "netLossAtStop": -20.95,
+        "rrNet": 1.94,
+        "netProfitAtTargetCAD": 58.13,
+        "netLossAtStopCAD": -29.96
+      },
+      "mode": "paper",
+      "paperReason": "paper-only: retired (Stocks-in-play ORB)",
+      "regime": "volatile",
+      "regimeDetail": {
+        "spy_rv10": 35.02,
+        "median": 11.41,
+        "asOfClose": "2026-11-30",
+        "stale": false
+      },
+      "feesSource": {
+        "url": "https://www.questrade.com/pricing/self-directed-commissions-plans-fees/transaction",
+        "checked": "2026-11-02"
+      },
+      "result": null,
+      "taken": "no",
+      "realPnl": null,
+      "realPnlCAD": null
     }
   ]
 }

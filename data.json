@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "Tue Dec 1, 2026 11:59 AM ET",
+  "lastUpdated": "Tue Dec 1, 2026 12:08 PM ET",
   "deskName": "K's AI Trading Desk",
   "tickers": [
     {
@@ -53,7 +53,7 @@
       "id": "news",
       "name": "News Desk",
       "role": "Trades fresh news-catalyst momentum · devil's-advocate debate before every entry (veto only)",
-      "status": "11:59 X news scan (8 stories): only RBRK follow-ups; no signal",
+      "status": "12:06 ET: checked last-hour headlines (IREN, Rubrik, Micron, NVDA stake report, PLTR Bernstein); none a fresh company catalyst meeting the rules. CBRS/RBRK/PCVX catalysts are pre-market (>60 min).",
       "pnlToday": 0,
       "pnlWeek": 0.0,
       "pnlAllTime": 0.0,
@@ -62,22 +62,22 @@
       "tradesAllTime": 0,
       "activity": {
         "now": "No fresh catalyst <60m",
-        "detail": "11:59 X news scan (8 stories): only RBRK follow-ups; no signal",
-        "since": "2026-12-01T11:59:17-05:00",
+        "detail": "12:06 ET: checked last-hour headlines (IREN, Rubrik, Micron, NVDA stake report, PLTR Bernstein); none a fresh company catalyst meeting the rules. CBRS/RBRK/PCVX catalysts are pre-market (>60 min).",
+        "since": "2026-12-01T12:08:40-05:00",
         "state": "done",
         "log": [
           "11:56 news: 0 signals",
           "16:50 EOD review done",
           "09:08 2 web searches, X news"
         ],
-        "next": "Intraday 9:45"
+        "next": "Next check 12:20"
       }
     },
     {
       "id": "whale",
       "name": "Whale Tracker",
       "role": "Stocks-in-play scout for Quant Lab (RVOL >= 2 / news catalyst morning list); QQQ RVOL breakout is PAPER ONLY from Nov 16 (rest retired Nov 2)",
-      "status": "11:50 bar closed 668.34 above session high 668.15, above VWAP, RVOL 0.51 < 2.0 (paper). No signal",
+      "status": "12:06 ET: QQQ 5-min closes above session high at 10:55 and 11:50 ET had RVOL 0.91 / 0.51 (need 2.0). No signal.",
       "pnlToday": 0,
       "pnlWeek": 0.0,
       "pnlAllTime": 0.0,
@@ -85,11 +85,11 @@
       "tradesWeek": 0,
       "tradesAllTime": 0,
       "activity": {
-        "now": "QQQ high break RVOL 0.51",
-        "detail": "11:50 bar closed 668.34 above session high 668.15, above VWAP, RVOL 0.51 < 2.0 (paper). No signal",
-        "since": "2026-12-01T11:59:17-05:00",
+        "now": "QQQ: no RVOL breakout",
+        "detail": "12:06 ET: QQQ 5-min closes above session high at 10:55 and 11:50 ET had RVOL 0.91 / 0.51 (need 2.0). No signal.",
+        "since": "2026-12-01T12:08:40-05:00",
         "state": "done",
-        "next": "Intraday 9:45",
+        "next": "Next check 12:20",
         "log": [
           "11:56 QQQ RVOL fail 0.60/0.58",
           "16:50 EOD review done",
@@ -101,21 +101,21 @@
       "id": "risk",
       "name": "Risk Manager",
       "role": "Runs risk_check.py before every order: per-bot budgets, auto-pauses, one bet per correlation group",
-      "status": "Desk 0/150 CAD used, 0/4 positions",
+      "status": "12:06 ET: CBRS and PCVX SIP-ORB blocked (paper-only). Desk 0/150 used, 0/4 open.",
       "pnlToday": 0,
       "pnlWeek": 0.0,
       "pnlAllTime": 0.0,
       "tradesToday": 0,
       "tradesWeek": 0,
       "tradesAllTime": 0,
-      "rejectedToday": 0,
+      "rejectedToday": 2,
       "rejectedWeek": 10,
       "rejectedAllTime": 25,
       "activity": {
-        "now": "0 checks, 0 open",
-        "detail": "Desk 0/150 CAD used, 0/4 positions",
-        "since": "2026-12-01T10:01:58-05:00",
-        "state": "idle",
+        "now": "Blocked 2 paper ideas",
+        "detail": "12:06 ET: CBRS and PCVX SIP-ORB blocked (paper-only). Desk 0/150 used, 0/4 open.",
+        "since": "2026-12-01T12:08:40-05:00",
+        "state": "done",
         "log": [
           "16:50 risk update",
           "10:03 blocked TSLA, SMMT (paper-only)",
@@ -128,7 +128,7 @@
       "id": "kiwi",
       "name": "Kiwi",
       "role": "Head of desk. Leads: sends each valid order to Questrade; K approves it in the app.",
-      "status": "No valid live signals; account flat; watchlist refreshed",
+      "status": "Account 0944: 0 positions, 0 working orders, 0 instructions today. Buying power about 123 CAD combined.",
       "pnlToday": 0,
       "pnlWeek": 0,
       "pnlAllTime": 0,
@@ -136,23 +136,23 @@
       "tradesWeek": 0,
       "tradesAllTime": 0,
       "activity": {
-        "now": "11:59 run: 0 orders",
-        "detail": "No valid live signals; account flat; watchlist refreshed",
-        "since": "2026-12-01T11:59:18-05:00",
+        "now": "12:06 run: no orders",
+        "detail": "Account 0944: 0 positions, 0 working orders, 0 instructions today. Buying power about 123 CAD combined.",
+        "since": "2026-12-01T12:08:40-05:00",
         "state": "done",
         "log": [
           "09:12 pre-market scan done",
           "09:33 open check done",
           "16:55 daily review"
         ],
-        "next": "Intraday 9:45"
+        "next": "Next run 12:20"
       }
     },
     {
       "id": "quant",
       "name": "Quant Lab",
       "role": "Trades the 15-min ORB (paper again from Nov 24: long side negative OOS/live; shorts need the borrow agreement) and the Stocks-in-play ORB (paper); VWAP reclaim/loss is paper-only (retired); runs walk-forward tests",
-      "status": "11:30 15-min bar: AMZN closed below VWAP, RVOL 1.15 < 1.5 (paper). No signal",
+      "status": "12:06 ET: logged 2 late paper SIP-ORB ideas (CBRS long break 9:55, PCVX short break 10:05); paper-only, no orders.",
       "pnlToday": 0,
       "pnlWeek": 0.0,
       "pnlAllTime": -24.61,
@@ -160,11 +160,11 @@
       "tradesWeek": 0,
       "tradesAllTime": 2,
       "activity": {
-        "now": "AMZN VWAP loss: RVOL 1.15",
-        "detail": "11:30 15-min bar: AMZN closed below VWAP, RVOL 1.15 < 1.5 (paper). No signal",
-        "since": "2026-12-01T11:59:17-05:00",
+        "now": "SIP ORB: CBRS/PCVX paper",
+        "detail": "12:06 ET: logged 2 late paper SIP-ORB ideas (CBRS long break 9:55, PCVX short break 10:05); paper-only, no orders.",
+        "since": "2026-12-01T12:08:40-05:00",
         "state": "done",
-        "next": "OR check 9:45",
+        "next": "Next check 12:20",
         "log": [
           "10:40 XIU ORB fails RVOL",
           "10:55 AMZN/MSFT ORB fail RVOL",
@@ -208,16 +208,16 @@
       "tradesWeek": 0,
       "tradesAllTime": 0,
       "activity": {
-        "now": "No source signal",
+        "now": "No live signal to express",
         "detail": "Debit spreads only express another bot's valid signal; none this run",
-        "since": "2026-12-01T10:01:58-05:00",
+        "since": "2026-12-01T12:08:40-05:00",
         "state": "idle",
         "log": [
           "14:35 window closed, 0 spreads",
           "09:59 no live underlying signal",
           "16:50 EOD"
         ],
-        "next": "Intraday 9:45"
+        "next": "Next check 12:20"
       }
     }
   ],
@@ -739,8 +739,8 @@
   "paper": {
     "currency": "CAD",
     "basis": "net of fees, resolved ideas only",
-    "updated": "2026-11-30T16:51:22-05:00",
-    "ideasLogged": 51,
+    "updated": "2026-12-01T12:08:27-05:00",
+    "ideasLogged": 53,
     "byDate": {
       "2026-11-02": {
         "net": 75.71,
@@ -871,6 +871,16 @@
         "wins": 1,
         "real": 0.0,
         "taken": 0
+      },
+      "2026-12-01": {
+        "net": 0.0,
+        "ideas": 2,
+        "resolved": 0,
+        "open": 2,
+        "filled": 0,
+        "wins": 0,
+        "real": 0.0,
+        "taken": 0
       }
     }
   },
@@ -894,8 +904,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 52.45,
-      "priceTime": "2026-12-01T11:58:48-05:00",
+      "last": 52.49,
+      "priceTime": "2026-12-01T12:06:58-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -919,7 +929,7 @@
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
       "last": 94.77,
-      "priceTime": "2026-12-01T11:55:54-05:00",
+      "priceTime": "2026-12-01T12:06:57-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -942,35 +952,44 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 14.05,
-      "priceTime": "2026-12-01T11:58:51-05:00",
+      "last": 14.03,
+      "priceTime": "2026-12-01T12:06:59-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
     {
       "date": "2026-12-01",
       "ticker": "CBRS",
-      "status": "watching",
+      "status": "skipped",
       "closeBy": "16:00",
       "addedAt": "2026-12-01T09:08:39-05:00",
       "side": "long",
-      "strategy": "News-catalyst momentum",
-      "bot": "news",
+      "strategy": "Stocks-in-play ORB",
+      "bot": "quant",
       "reason": "+18% pre-mkt (117.80) on Nvidia partnership; pre-mkt vol 3.4M vs 13.0M avg. Pullback-hold long only after debate",
-      "testNote": "untested; debate required",
+      "testNote": "paper-only (sip_orb)",
       "tvSymbol": "NASDAQ:CBRS",
       "tested": false,
       "currency": "USD",
-      "rr": null,
-      "rrNet": null,
-      "netProfitAtTarget": null,
-      "netLossAtStop": null,
-      "netProfitAtTargetCAD": null,
-      "netLossAtStopCAD": null,
-      "last": 124.8716,
-      "priceTime": "2026-12-01T11:58:51-05:00",
+      "rr": 2.0,
+      "rrNet": 1.94,
+      "netProfitAtTarget": 42.31,
+      "netLossAtStop": -21.81,
+      "netProfitAtTargetCAD": 60.49,
+      "netLossAtStopCAD": -31.18,
+      "last": 123.63,
+      "priceTime": "2026-12-01T12:06:59-05:00",
       "openPnl": null,
-      "openPnlCAD": null
+      "openPnlCAD": null,
+      "entry": 122.95,
+      "stop": 112.21,
+      "target": 144.43,
+      "shares": 2,
+      "planFrom": "journal",
+      "journalId": "2026-12-01-CBRS-1",
+      "statusAt": "2026-12-01T12:08:49-05:00",
+      "triggeredAt": "2026-12-01T12:06:59-05:00",
+      "triggerPrice": 123.63
     },
     {
       "date": "2026-12-01",
@@ -992,34 +1011,44 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 101.3454,
-      "priceTime": "2026-12-01T11:58:52-05:00",
+      "last": 100.88,
+      "priceTime": "2026-12-01T12:06:59-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
     {
       "date": "2026-12-01",
       "ticker": "PCVX",
-      "status": "watching",
+      "status": "skipped",
       "closeBy": "16:00",
       "addedAt": "2026-12-01T09:08:39-05:00",
-      "strategy": "News-catalyst momentum",
-      "bot": "news",
+      "strategy": "Stocks-in-play ORB",
+      "bot": "quant",
       "reason": "VAX-31 infant Ph2 data: Questrade pre-mkt -13.7% (56.15) vs early reports of +18%; wide spread, watch only",
-      "testNote": "untested",
+      "testNote": "paper-only (sip_orb)",
       "tvSymbol": "NASDAQ:PCVX",
       "tested": false,
       "currency": "USD",
-      "rr": null,
-      "rrNet": null,
-      "netProfitAtTarget": null,
-      "netLossAtStop": null,
-      "netProfitAtTargetCAD": null,
-      "netLossAtStopCAD": null,
-      "last": 49.095,
-      "priceTime": "2026-12-01T11:58:50-05:00",
+      "rr": 2.0,
+      "rrNet": 1.94,
+      "netProfitAtTarget": 40.66,
+      "netLossAtStop": -20.95,
+      "netProfitAtTargetCAD": 58.13,
+      "netLossAtStopCAD": -29.96,
+      "last": 49.32,
+      "priceTime": "2026-12-01T12:06:52-05:00",
       "openPnl": null,
-      "openPnlCAD": null
+      "openPnlCAD": null,
+      "side": "short",
+      "entry": 52.72,
+      "stop": 57.88,
+      "target": 42.4,
+      "shares": 4,
+      "planFrom": "journal",
+      "journalId": "2026-12-01-PCVX-1",
+      "statusAt": "2026-12-01T12:08:49-05:00",
+      "triggeredAt": "2026-12-01T12:06:52-05:00",
+      "triggerPrice": 49.32
     },
     {
       "date": "2026-12-01",
@@ -1040,8 +1069,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 157.28,
-      "priceTime": "2026-12-01T11:58:52-05:00",
+      "last": 156.93,
+      "priceTime": "2026-12-01T12:06:58-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1064,8 +1093,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 86.25,
-      "priceTime": "2026-12-01T11:58:50-05:00",
+      "last": 85.9751,
+      "priceTime": "2026-12-01T12:06:58-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1088,13 +1117,13 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 667.33,
-      "priceTime": "2026-12-01T11:58:51-05:00",
+      "last": 666.62,
+      "priceTime": "2026-12-01T12:06:59-05:00",
       "openPnl": null,
       "openPnlCAD": null
     }
   ],
-  "watchlistUpdated": "2026-12-01T11:59:17-05:00",
+  "watchlistUpdated": "2026-12-01T12:08:49-05:00",
   "scorecard": {
     "updated": "2026-11-30T16:51:22-05:00",
     "currency": "CAD",
@@ -1414,7 +1443,7 @@
   ],
   "riskBudgets": {
     "date": "2026-12-01",
-    "updated": "2026-12-01T11:58:52-05:00",
+    "updated": "2026-12-01T12:08:49-05:00",
     "bots": {
       "scanner": {
         "budget": 50,
