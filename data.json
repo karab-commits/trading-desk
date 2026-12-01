@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "Tue Dec 1, 2026 1:56 PM ET",
+  "lastUpdated": "Tue Dec 1, 2026 2:12 PM ET",
   "deskName": "K's AI Trading Desk",
   "tickers": [
     {
@@ -53,7 +53,7 @@
       "id": "news",
       "name": "News Desk",
       "role": "Trades fresh news-catalyst momentum · devil's-advocate debate before every entry (veto only)",
-      "status": "13:57 ET: only repeat stories (Rubrik, NVDA stake report, OpenAI, Dangote). No signal.",
+      "status": "14:12 ET: only market recaps and a Marvell earnings preview. No signal.",
       "pnlToday": 0,
       "pnlWeek": 0.0,
       "pnlAllTime": 0.0,
@@ -62,22 +62,22 @@
       "tradesAllTime": 0,
       "activity": {
         "now": "No fresh catalyst <60m",
-        "detail": "13:57 ET: only repeat stories (Rubrik, NVDA stake report, OpenAI, Dangote). No signal.",
-        "since": "2026-12-01T13:56:50-05:00",
+        "detail": "14:12 ET: only market recaps and a Marvell earnings preview. No signal.",
+        "since": "2026-12-01T14:12:43-05:00",
         "state": "done",
         "log": [
           "11:56 news: 0 signals",
           "16:50 EOD review done",
           "09:08 2 web searches, X news"
         ],
-        "next": "Next check 14:10"
+        "next": "Next check 14:25"
       }
     },
     {
       "id": "whale",
       "name": "Whale Tracker",
       "role": "Stocks-in-play scout for Quant Lab (RVOL >= 2 / news catalyst morning list); QQQ RVOL breakout is PAPER ONLY from Nov 16 (rest retired Nov 2)",
-      "status": "13:57 ET: no 5-min close above the 668.59 session high. No signal.",
+      "status": "14:12 ET: 14:00 ET 5-min bar closed 669.11 above the 668.59 session high, but RVOL 1.14 (need 2.0). No signal.",
       "pnlToday": 0,
       "pnlWeek": 0.0,
       "pnlAllTime": 0.0,
@@ -85,11 +85,11 @@
       "tradesWeek": 0,
       "tradesAllTime": 0,
       "activity": {
-        "now": "QQQ: no RVOL breakout",
-        "detail": "13:57 ET: no 5-min close above the 668.59 session high. No signal.",
-        "since": "2026-12-01T13:56:50-05:00",
+        "now": "QQQ break, RVOL 1.14<2",
+        "detail": "14:12 ET: 14:00 ET 5-min bar closed 669.11 above the 668.59 session high, but RVOL 1.14 (need 2.0). No signal.",
+        "since": "2026-12-01T14:12:43-05:00",
         "state": "done",
-        "next": "Next check 14:10",
+        "next": "Next check 14:25",
         "log": [
           "11:56 QQQ RVOL fail 0.60/0.58",
           "16:50 EOD review done",
@@ -136,16 +136,16 @@
       "tradesWeek": 0,
       "tradesAllTime": 0,
       "activity": {
-        "now": "13:57 run: no orders",
+        "now": "14:12 run: no orders",
         "detail": "Account 0944: 0 positions, 0 working orders. No new signals.",
-        "since": "2026-12-01T13:56:50-05:00",
+        "since": "2026-12-01T14:12:43-05:00",
         "state": "done",
         "log": [
           "09:12 pre-market scan done",
           "09:33 open check done",
           "16:55 daily review"
         ],
-        "next": "Next run 14:10"
+        "next": "Next run 14:25"
       }
     },
     {
@@ -904,8 +904,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 52.36,
-      "priceTime": "2026-12-01T13:56:36-05:00",
+      "last": 52.34,
+      "priceTime": "2026-12-01T14:12:33-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -929,7 +929,7 @@
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
       "last": 94.53,
-      "priceTime": "2026-12-01T13:56:36-05:00",
+      "priceTime": "2026-12-01T14:12:33-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -952,8 +952,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 14.005,
-      "priceTime": "2026-12-01T13:56:36-05:00",
+      "last": 13.945,
+      "priceTime": "2026-12-01T14:12:32-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -977,8 +977,8 @@
       "netLossAtStop": -21.81,
       "netProfitAtTargetCAD": 60.49,
       "netLossAtStopCAD": -31.18,
-      "last": 118.59,
-      "priceTime": "2026-12-01T13:56:35-05:00",
+      "last": 117.5,
+      "priceTime": "2026-12-01T14:12:31-05:00",
       "openPnl": null,
       "openPnlCAD": null,
       "entry": 122.95,
@@ -1011,8 +1011,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 98.78,
-      "priceTime": "2026-12-01T13:56:37-05:00",
+      "last": 99.26,
+      "priceTime": "2026-12-01T14:12:32-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1035,8 +1035,8 @@
       "netLossAtStop": -20.95,
       "netProfitAtTargetCAD": 58.13,
       "netLossAtStopCAD": -29.96,
-      "last": 49.245,
-      "priceTime": "2026-12-01T13:56:20-05:00",
+      "last": 49.155,
+      "priceTime": "2026-12-01T14:12:33-05:00",
       "openPnl": null,
       "openPnlCAD": null,
       "side": "short",
@@ -1069,8 +1069,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 156.3199,
-      "priceTime": "2026-12-01T13:56:36-05:00",
+      "last": 156.17,
+      "priceTime": "2026-12-01T14:12:34-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1093,8 +1093,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 85.79,
-      "priceTime": "2026-12-01T13:56:36-05:00",
+      "last": 85.9,
+      "priceTime": "2026-12-01T14:12:33-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1117,13 +1117,13 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 668.37,
-      "priceTime": "2026-12-01T13:56:36-05:00",
+      "last": 668.59,
+      "priceTime": "2026-12-01T14:12:34-05:00",
       "openPnl": null,
       "openPnlCAD": null
     }
   ],
-  "watchlistUpdated": "2026-12-01T13:56:44-05:00",
+  "watchlistUpdated": "2026-12-01T14:12:37-05:00",
   "scorecard": {
     "updated": "2026-11-30T16:51:22-05:00",
     "currency": "CAD",
@@ -1443,7 +1443,7 @@
   ],
   "riskBudgets": {
     "date": "2026-12-01",
-    "updated": "2026-12-01T13:56:35-05:00",
+    "updated": "2026-12-01T14:12:33-05:00",
     "bots": {
       "scanner": {
         "budget": 50,
