@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T09:09:00-05:00",
+ "lastUpdated": "2026-12-01T09:32:00-05:00",
  "deskName": "K's AI Trading Desk",
  "tickers": [
   {
@@ -29,7 +29,7 @@
    "id": "scanner",
    "name": "Scanner",
    "role": "Scans for big-gap fades (XIU active; SOFI, HXT testing)",
-   "status": "Triggers: XIU 0.598 (paper), HXT 1.038, SOFI 0.572. Pre-mkt gaps +0.28 / -0.24 / +0.29: none yet",
+   "status": "XIU +0.20 vs 0.598, HXT +0.39 vs 1.038, SOFI +0.185 vs 0.572. 0 orders",
    "pnlToday": 0,
    "pnlWeek": 0.0,
    "pnlAllTime": 0.0,
@@ -37,16 +37,16 @@
    "tradesWeek": 0,
    "tradesAllTime": 0,
    "activity": {
-    "now": "Gap check at 9:30",
-    "detail": "Triggers: XIU 0.598 (paper), HXT 1.038, SOFI 0.572. Pre-mkt gaps +0.28 / -0.24 / +0.29: none yet",
-    "since": "2026-12-01T09:08:39-05:00",
-    "state": "waiting",
+    "now": "Open: no gap fades",
+    "detail": "XIU +0.20 vs 0.598, HXT +0.39 vs 1.038, SOFI +0.185 vs 0.572. 0 orders",
+    "since": "2026-12-01T09:31:30-05:00",
+    "state": "done",
     "log": [
      "16:50 EOD review done",
      "09:10 ATR14 from Questrade 1d bars",
      "09:31 open check: no trigger"
     ],
-    "next": "Open check 9:30"
+    "next": "Intraday 9:45"
    }
   },
   {
@@ -101,7 +101,7 @@
    "id": "risk",
    "name": "Risk Manager",
    "role": "Runs risk_check.py before every order: per-bot budgets, auto-pauses, one bet per correlation group",
-   "status": "Mood volatile (SPY rv10 35.0% vs 11.4%). No bot paused. 0 open positions",
+   "status": "No opening signal reached Risk. Mood volatile. No bot paused. 0/150 used",
    "pnlToday": 0,
    "pnlWeek": 0.0,
    "pnlAllTime": 0.0,
@@ -112,23 +112,23 @@
    "rejectedWeek": 10,
    "rejectedAllTime": 25,
    "activity": {
-    "now": "Budgets 0/150 used",
-    "detail": "Mood volatile (SPY rv10 35.0% vs 11.4%). No bot paused. 0 open positions",
-    "since": "2026-12-01T09:08:40-05:00",
-    "state": "working",
+    "now": "0 checks, 0 rejects",
+    "detail": "No opening signal reached Risk. Mood volatile. No bot paused. 0/150 used",
+    "since": "2026-12-01T09:31:30-05:00",
+    "state": "done",
     "log": [
      "16:50 risk update",
      "10:03 blocked TSLA, SMMT (paper-only)",
      "16:55 risk update"
     ],
-    "next": "Check each order"
+    "next": "Intraday 9:45"
    }
   },
   {
    "id": "kiwi",
    "name": "Kiwi",
    "role": "Head of desk. Leads: sends each valid order to Questrade; K approves it in the app.",
-   "status": "Pre-market done; gap re-check at the open",
+   "status": "No gap-fade trigger at 9:30. BP reads 126 CAD (cash 300 CAD / -118.90 USD)",
    "pnlToday": 0,
    "pnlWeek": 0,
    "pnlAllTime": 0,
@@ -136,16 +136,16 @@
    "tradesWeek": 0,
    "tradesAllTime": 0,
    "activity": {
-    "now": "Waiting for 9:30 open",
-    "detail": "Pre-market done; gap re-check at the open",
-    "since": "2026-12-01T09:08:40-05:00",
-    "state": "waiting",
+    "now": "Open: 0 orders",
+    "detail": "No gap-fade trigger at 9:30. BP reads 126 CAD (cash 300 CAD / -118.90 USD)",
+    "since": "2026-12-01T09:31:30-05:00",
+    "state": "done",
     "log": [
      "09:12 pre-market scan done",
      "09:33 open check done",
      "16:55 daily review"
     ],
-    "next": "Open 9:30"
+    "next": "Intraday 9:45"
    }
   },
   {
@@ -229,11 +229,11 @@
   "openPositions": 0,
   "accountLabel": "Questrade margin",
   "accountLast4": "0944",
-  "asOf": "2026-12-01T09:07:00-05:00",
+  "asOf": "2026-12-01T09:31:00-05:00",
   "dailyLossStop": 150,
   "maxOpenPositions": 4,
   "buyingPowerUSD": 86.6,
-  "note": "Questrade 0944 pre-market Dec 1 09:07 ET: combined equity 130.24 CAD (cash 300.00 CAD / -118.90 USD), buying power 126.42 CAD combined (CAD 300.00, USD -118.90). 0 positions, 0 open orders. Same low pre-market cash reading as Nov 30 (cleared to 2,500 CAD later); re-read at 9:30."
+  "note": "Questrade 0944 at 9:31 ET Dec 1: combined equity 130.24 CAD (cash 300.00 CAD / -118.90 USD), buying power 126.42 CAD combined. 0 positions, 0 open orders. Still the low cash reading after the open (Nov 30's pre-market 280 CAD reading cleared to 2,500 CAD later)."
  },
  "todayTrade": {
   "symbol": "-",
@@ -612,6 +612,10 @@
   {
    "date": "Dec 1",
    "text": "Pre-market: mood volatile (SPY rv10 35.0% vs 11.4% median); futures up (S&P ~+0.7%, Nasdaq ~+1%; SPY 735.66 pre-mkt); triggers XIU 0.598 (paper), HXT 1.038, SOFI 0.572, pre-mkt gaps +0.28/-0.24/+0.29 under trigger; news CBRS long, RBRK short, PCVX watch; scout NVDA MSTR QQQ (paper). Account reads 126 CAD BP pre-market (Nov 30 pattern)."
+  },
+  {
+   "date": "Dec 1",
+   "text": "9:30 open: no gap fades (XIU +0.20 vs 0.598, HXT +0.39 vs 1.038, SOFI +0.185 vs 0.572); 0 orders sent. Account 0944 BP 126.42 CAD combined at 9:31 (cash 300 CAD / -118.90 USD)."
   }
  ],
  "sources": [
@@ -874,12 +878,12 @@
   {
    "date": "2026-12-01",
    "ticker": "XIU.TO",
-   "status": "watching",
+   "status": "skipped",
    "closeBy": "16:00",
    "addedAt": "2026-12-01T09:08:39-05:00",
    "strategy": "Big-gap fade XIU (paper only)",
    "bot": "scanner",
-   "reason": "Gap fade at 9:30: buy if open <= 51.60 (close 52.20 - 0.598 trig, ATR14 0.797), short if open >= 52.80. Pre-mkt indicative +0.28: no signal yet",
+   "reason": "9:30 open 52.40 vs close 52.20 = gap +0.20 < trigger 0.598: no signal (paper-only strategy anyway)",
    "testNote": "XIU paper only: OOS +0.021R/42, 2/5 windows",
    "tvSymbol": "TSX:XIU",
    "tested": false,
@@ -890,20 +894,20 @@
    "netLossAtStop": null,
    "netProfitAtTargetCAD": null,
    "netLossAtStopCAD": null,
-   "last": 52.48,
-   "priceTime": "2026-12-01T09:08:39-05:00",
+   "last": 52.46,
+   "priceTime": "2026-12-01T09:31:30-05:00",
    "openPnl": null,
    "openPnlCAD": null
   },
   {
    "date": "2026-12-01",
    "ticker": "HXT.TO",
-   "status": "watching",
+   "status": "skipped",
    "closeBy": "16:00",
    "addedAt": "2026-12-01T09:08:39-05:00",
    "strategy": "Big-gap fade HXT",
    "bot": "scanner",
-   "reason": "Gap fade at 9:30: buy if open <= 93.22 (close 94.26 - 1.038 trig, ATR14 1.384), short if open >= 95.30. Pre-mkt indicative -0.24: no signal yet",
+   "reason": "9:30 open 94.65 vs close 94.26 = gap +0.39 < trigger 1.038: no signal",
    "testNote": "testing: OOS +0.055R/42 (3/5)",
    "tvSymbol": "TSX:HXT",
    "tested": false,
@@ -914,20 +918,20 @@
    "netLossAtStop": null,
    "netProfitAtTargetCAD": null,
    "netLossAtStopCAD": null,
-   "last": 94.02,
-   "priceTime": "2026-12-01T09:08:39-05:00",
+   "last": 94.75,
+   "priceTime": "2026-12-01T09:31:30-05:00",
    "openPnl": null,
    "openPnlCAD": null
   },
   {
    "date": "2026-12-01",
    "ticker": "SOFI",
-   "status": "watching",
+   "status": "skipped",
    "closeBy": "16:00",
    "addedAt": "2026-12-01T09:08:39-05:00",
    "strategy": "Big-gap fade SOFI",
    "bot": "scanner",
-   "reason": "Gap fade at 9:30: buy if open <= 12.91 (close 13.48 - 0.572 trig, ATR14 0.763), short if open >= 14.05. Pre-mkt 13.77 (+0.29): no signal yet",
+   "reason": "9:30 open 13.665 vs close 13.48 = gap +0.185 < trigger 0.572: no signal",
    "testNote": "testing: OOS +0.391R/12 (5/5)",
    "tvSymbol": "NASDAQ:SOFI",
    "tested": false,
@@ -938,8 +942,8 @@
    "netLossAtStop": null,
    "netProfitAtTargetCAD": null,
    "netLossAtStopCAD": null,
-   "last": 13.7667,
-   "priceTime": "2026-12-01T09:08:39-05:00",
+   "last": 13.61,
+   "priceTime": "2026-12-01T09:31:30-05:00",
    "openPnl": null,
    "openPnlCAD": null
   },
@@ -1090,7 +1094,7 @@
    "openPnlCAD": null
   }
  ],
- "watchlistUpdated": "2026-12-01T09:08:39-05:00",
+ "watchlistUpdated": "2026-12-01T09:31:30-05:00",
  "scorecard": {
   "updated": "2026-11-30T16:51:22-05:00",
   "currency": "CAD",

@@ -1,7 +1,7 @@
 {
  "_meta": {
   "version": 1,
-  "updated": "2026-12-01T09:08:39-05:00",
+  "updated": "2026-12-01T09:31:30-05:00",
   "tz": "America/Toronto",
   "note": "Real counts only, written by count.py and the desk scripts. Top-level YYYY-MM-DD keys -> bot id -> counters. _audits holds reconstructed past totals that are NOT part of any day, the per-bot bars or the 7-day average."
  },
@@ -5336,7 +5336,7 @@
    "fills": 0,
    "backtestVariants": 0,
    "simulatedTrades": 0,
-   "runs": 0,
+   "runs": 1,
    "symbolsQuoted": {
     "unique": [],
     "total": 0
@@ -5346,10 +5346,10 @@
     "count": 0,
     "seen": []
    },
-   "lastRun": null
+   "lastRun": "2026-12-01T09:31:30-05:00"
   },
   "scanner": {
-   "quotesCalls": 1,
+   "quotesCalls": 2,
    "barCalls": 3,
    "bars": 71,
    "optionCalls": 0,
@@ -5374,7 +5374,7 @@
      "SPY",
      "QQQ"
     ],
-    "total": 5
+    "total": 8
    },
    "headlines": {
     "items": [],
