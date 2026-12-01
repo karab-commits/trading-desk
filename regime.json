@@ -1,13 +1,13 @@
 {
- "date": "2026-11-30",
- "spy_rv10": 34.77,
+ "date": "2026-12-01",
+ "spy_rv10": 35.02,
  "median": 11.41,
  "regime": "volatile",
- "asOfClose": "2026-11-27",
- "bars": 541,
+ "asOfClose": "2026-11-30",
+ "bars": 542,
  "stale": false,
  "units": "annualized %",
  "method": "SPY 10-day realized vol (log returns, annualized) through the prior close vs its trailing 250-session median; volatile if above",
  "note": "Tag only, no filter yet. Revisit as a filter after ~100 more trades (gap fade: calm +0.06R / volatile +0.24R on 116 trades).",
- "updated": "2026-11-30T09:03:01-05:00"
+ "updated": "2026-12-01T09:07:39-05:00"
 }
