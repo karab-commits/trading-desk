@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "Tue Dec 1, 2026 12:08 PM ET",
+  "lastUpdated": "Tue Dec 1, 2026 12:23 PM ET",
   "deskName": "K's AI Trading Desk",
   "tickers": [
     {
@@ -53,7 +53,7 @@
       "id": "news",
       "name": "News Desk",
       "role": "Trades fresh news-catalyst momentum · devil's-advocate debate before every entry (veto only)",
-      "status": "12:06 ET: checked last-hour headlines (IREN, Rubrik, Micron, NVDA stake report, PLTR Bernstein); none a fresh company catalyst meeting the rules. CBRS/RBRK/PCVX catalysts are pre-market (>60 min).",
+      "status": "12:23 ET: new last-hour headlines (Marvell earnings preview, after the close; NVDA stake report follow-up) are not qualifying fresh company catalysts. No signal.",
       "pnlToday": 0,
       "pnlWeek": 0.0,
       "pnlAllTime": 0.0,
@@ -62,22 +62,22 @@
       "tradesAllTime": 0,
       "activity": {
         "now": "No fresh catalyst <60m",
-        "detail": "12:06 ET: checked last-hour headlines (IREN, Rubrik, Micron, NVDA stake report, PLTR Bernstein); none a fresh company catalyst meeting the rules. CBRS/RBRK/PCVX catalysts are pre-market (>60 min).",
-        "since": "2026-12-01T12:08:40-05:00",
+        "detail": "12:23 ET: new last-hour headlines (Marvell earnings preview, after the close; NVDA stake report follow-up) are not qualifying fresh company catalysts. No signal.",
+        "since": "2026-12-01T12:23:25-05:00",
         "state": "done",
         "log": [
           "11:56 news: 0 signals",
           "16:50 EOD review done",
           "09:08 2 web searches, X news"
         ],
-        "next": "Next check 12:20"
+        "next": "Next check 12:35"
       }
     },
     {
       "id": "whale",
       "name": "Whale Tracker",
       "role": "Stocks-in-play scout for Quant Lab (RVOL >= 2 / news catalyst morning list); QQQ RVOL breakout is PAPER ONLY from Nov 16 (rest retired Nov 2)",
-      "status": "12:06 ET: QQQ 5-min closes above session high at 10:55 and 11:50 ET had RVOL 0.91 / 0.51 (need 2.0). No signal.",
+      "status": "12:23 ET: no new 5-min close above the 668.47 session high since 11:50 ET. No signal.",
       "pnlToday": 0,
       "pnlWeek": 0.0,
       "pnlAllTime": 0.0,
@@ -86,10 +86,10 @@
       "tradesAllTime": 0,
       "activity": {
         "now": "QQQ: no RVOL breakout",
-        "detail": "12:06 ET: QQQ 5-min closes above session high at 10:55 and 11:50 ET had RVOL 0.91 / 0.51 (need 2.0). No signal.",
-        "since": "2026-12-01T12:08:40-05:00",
+        "detail": "12:23 ET: no new 5-min close above the 668.47 session high since 11:50 ET. No signal.",
+        "since": "2026-12-01T12:23:25-05:00",
         "state": "done",
-        "next": "Next check 12:20",
+        "next": "Next check 12:35",
         "log": [
           "11:56 QQQ RVOL fail 0.60/0.58",
           "16:50 EOD review done",
@@ -128,7 +128,7 @@
       "id": "kiwi",
       "name": "Kiwi",
       "role": "Head of desk. Leads: sends each valid order to Questrade; K approves it in the app.",
-      "status": "Account 0944: 0 positions, 0 working orders, 0 instructions today. Buying power about 123 CAD combined.",
+      "status": "Account 0944: 0 positions, 0 working orders, 0 instructions today.",
       "pnlToday": 0,
       "pnlWeek": 0,
       "pnlAllTime": 0,
@@ -136,16 +136,16 @@
       "tradesWeek": 0,
       "tradesAllTime": 0,
       "activity": {
-        "now": "12:06 run: no orders",
-        "detail": "Account 0944: 0 positions, 0 working orders, 0 instructions today. Buying power about 123 CAD combined.",
-        "since": "2026-12-01T12:08:40-05:00",
+        "now": "12:23 run: no orders",
+        "detail": "Account 0944: 0 positions, 0 working orders, 0 instructions today.",
+        "since": "2026-12-01T12:23:25-05:00",
         "state": "done",
         "log": [
           "09:12 pre-market scan done",
           "09:33 open check done",
           "16:55 daily review"
         ],
-        "next": "Next run 12:20"
+        "next": "Next run 12:35"
       }
     },
     {
@@ -160,11 +160,11 @@
       "tradesWeek": 0,
       "tradesAllTime": 2,
       "activity": {
-        "now": "SIP ORB: CBRS/PCVX paper",
+        "now": "ORB done; SIP no new break",
         "detail": "12:06 ET: logged 2 late paper SIP-ORB ideas (CBRS long break 9:55, PCVX short break 10:05); paper-only, no orders.",
-        "since": "2026-12-01T12:08:40-05:00",
-        "state": "done",
-        "next": "Next check 12:20",
+        "since": "2026-12-01T12:23:25-05:00",
+        "state": "idle",
+        "next": "Next check 12:35",
         "log": [
           "10:40 XIU ORB fails RVOL",
           "10:55 AMZN/MSFT ORB fail RVOL",
@@ -210,14 +210,14 @@
       "activity": {
         "now": "No live signal to express",
         "detail": "Debit spreads only express another bot's valid signal; none this run",
-        "since": "2026-12-01T12:08:40-05:00",
+        "since": "2026-12-01T12:23:25-05:00",
         "state": "idle",
         "log": [
           "14:35 window closed, 0 spreads",
           "09:59 no live underlying signal",
           "16:50 EOD"
         ],
-        "next": "Next check 12:20"
+        "next": "Next check 12:35"
       }
     }
   ],
@@ -904,8 +904,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 52.49,
-      "priceTime": "2026-12-01T12:06:58-05:00",
+      "last": 52.45,
+      "priceTime": "2026-12-01T12:23:12-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -928,8 +928,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 94.77,
-      "priceTime": "2026-12-01T12:06:57-05:00",
+      "last": 94.76,
+      "priceTime": "2026-12-01T12:23:13-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -952,8 +952,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 14.03,
-      "priceTime": "2026-12-01T12:06:59-05:00",
+      "last": 14.0333,
+      "priceTime": "2026-12-01T12:23:12-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -977,8 +977,8 @@
       "netLossAtStop": -21.81,
       "netProfitAtTargetCAD": 60.49,
       "netLossAtStopCAD": -31.18,
-      "last": 123.63,
-      "priceTime": "2026-12-01T12:06:59-05:00",
+      "last": 124.1499,
+      "priceTime": "2026-12-01T12:23:12-05:00",
       "openPnl": null,
       "openPnlCAD": null,
       "entry": 122.95,
@@ -1011,8 +1011,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 100.88,
-      "priceTime": "2026-12-01T12:06:59-05:00",
+      "last": 99.695,
+      "priceTime": "2026-12-01T12:23:12-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1035,8 +1035,8 @@
       "netLossAtStop": -20.95,
       "netProfitAtTargetCAD": 58.13,
       "netLossAtStopCAD": -29.96,
-      "last": 49.32,
-      "priceTime": "2026-12-01T12:06:52-05:00",
+      "last": 49.6651,
+      "priceTime": "2026-12-01T12:23:12-05:00",
       "openPnl": null,
       "openPnlCAD": null,
       "side": "short",
@@ -1069,8 +1069,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 156.93,
-      "priceTime": "2026-12-01T12:06:58-05:00",
+      "last": 157.6,
+      "priceTime": "2026-12-01T12:23:13-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1093,8 +1093,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 85.9751,
-      "priceTime": "2026-12-01T12:06:58-05:00",
+      "last": 85.83,
+      "priceTime": "2026-12-01T12:23:12-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1117,13 +1117,13 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 666.62,
-      "priceTime": "2026-12-01T12:06:59-05:00",
+      "last": 666.625,
+      "priceTime": "2026-12-01T12:23:13-05:00",
       "openPnl": null,
       "openPnlCAD": null
     }
   ],
-  "watchlistUpdated": "2026-12-01T12:08:49-05:00",
+  "watchlistUpdated": "2026-12-01T12:23:25-05:00",
   "scorecard": {
     "updated": "2026-11-30T16:51:22-05:00",
     "currency": "CAD",
@@ -1443,7 +1443,7 @@
   ],
   "riskBudgets": {
     "date": "2026-12-01",
-    "updated": "2026-12-01T12:08:49-05:00",
+    "updated": "2026-12-01T12:23:12-05:00",
     "bots": {
       "scanner": {
         "budget": 50,
