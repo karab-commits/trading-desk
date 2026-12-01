@@ -4012,7 +4012,24 @@
         "url": "https://www.questrade.com/pricing/self-directed-commissions-plans-fees/transaction",
         "checked": "2026-11-02"
       },
-      "result": null,
+      "result": {
+        "outcome": "time",
+        "exit": 116.76,
+        "gross": -13.74,
+        "fees": {
+          "commission": 0.0,
+          "ecn": 0.0,
+          "sec": 0.0048,
+          "fx": 0.21,
+          "total": 0.2109
+        },
+        "net": -13.95,
+        "grossR": -0.64,
+        "netR": -0.649,
+        "netCAD": -19.95,
+        "entryUsed": 123.63,
+        "resolvedAt": "2026-12-01T16:42:32-05:00"
+      },
       "taken": "no",
       "realPnl": null,
       "realPnlCAD": null
@@ -4071,7 +4088,24 @@
         "url": "https://www.questrade.com/pricing/self-directed-commissions-plans-fees/transaction",
         "checked": "2026-11-02"
       },
-      "result": null,
+      "result": {
+        "outcome": "time",
+        "exit": 50.0,
+        "gross": -2.72,
+        "fees": {
+          "commission": 0.0,
+          "ecn": 0.0,
+          "sec": 0.0041,
+          "fx": 0.04,
+          "total": 0.0449
+        },
+        "net": -2.76,
+        "grossR": -0.132,
+        "netR": -0.134,
+        "netCAD": -3.95,
+        "entryUsed": 49.32,
+        "resolvedAt": "2026-12-01T16:42:32-05:00"
+      },
       "taken": "no",
       "realPnl": null,
       "realPnlCAD": null

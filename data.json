@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "Tue Dec 1, 2026 3:53 PM ET",
+  "lastUpdated": "Tue Dec 1, 2026 4:45 PM ET",
   "deskName": "K's AI Trading Desk",
   "tickers": [
     {
@@ -29,67 +29,67 @@
       "id": "scanner",
       "name": "Scanner",
       "role": "Scans for big-gap fades (XIU active; SOFI, HXT testing)",
-      "status": "9:30 open check: XIU/HXT/SOFI gaps under trigger; no order",
-      "pnlToday": 0,
+      "status": "Dec 1: XIU/HXT/SOFI gaps under trigger at 9:30; no order.",
+      "pnlToday": 0.0,
       "pnlWeek": 0.0,
       "pnlAllTime": 0.0,
       "tradesToday": 0,
       "tradesWeek": 0,
       "tradesAllTime": 0,
       "activity": {
-        "now": "Gap fades: no trigger",
-        "detail": "9:30 open check: XIU/HXT/SOFI gaps under trigger; no order",
-        "since": "2026-12-01T10:01:55-05:00",
-        "state": "done",
+        "now": "No gap fade today",
+        "detail": "Dec 1: XIU/HXT/SOFI gaps under trigger at 9:30; no order.",
+        "since": "2026-12-01T16:45:28-05:00",
+        "state": "idle",
         "log": [
           "16:50 EOD review done",
           "09:10 ATR14 from Questrade 1d bars",
           "09:31 open check: no trigger"
         ],
-        "next": "Intraday 9:45"
+        "next": "Wed 9:30 open check"
       }
     },
     {
       "id": "news",
       "name": "News Desk",
       "role": "Trades fresh news-catalyst momentum · devil's-advocate debate before every entry (veto only)",
-      "status": "News Desk entry window (9:45-14:30 ET) closed; no signals today.",
-      "pnlToday": 0,
+      "status": "Dec 1: RBRK short and CBRS long watched; no valid News Desk entry, 0 orders.",
+      "pnlToday": 0.0,
       "pnlWeek": 0.0,
       "pnlAllTime": 0.0,
       "tradesToday": 0,
       "tradesWeek": 0,
       "tradesAllTime": 0,
       "activity": {
-        "now": "Window closed 14:30",
-        "detail": "News Desk entry window (9:45-14:30 ET) closed; no signals today.",
-        "since": "2026-12-01T14:41:00-05:00",
+        "now": "No signal today",
+        "detail": "Dec 1: RBRK short and CBRS long watched; no valid News Desk entry, 0 orders.",
+        "since": "2026-12-01T16:45:28-05:00",
         "state": "idle",
         "log": [
           "11:56 news: 0 signals",
           "16:50 EOD review done",
           "09:08 2 web searches, X news"
         ],
-        "next": "Tomorrow 9:45"
+        "next": "Wed 9:45"
       }
     },
     {
       "id": "whale",
       "name": "Whale Tracker",
       "role": "Stocks-in-play scout for Quant Lab (RVOL >= 2 / news catalyst morning list); QQQ RVOL breakout is PAPER ONLY from Nov 16 (rest retired Nov 2)",
-      "status": "14:51 ET: QQQ last 669.9, session high 669.93. Break bars: 19:45 669.81 288889 prior 669.78; 19:50 669.885 48442 prior 669.86",
-      "pnlToday": 0,
+      "status": "Dec 1: QQQ RVOL breakout (paper) no valid signal; record unchanged 2 targets / 4 stops (next stop retires it).",
+      "pnlToday": 0.0,
       "pnlWeek": 0.0,
       "pnlAllTime": 0.0,
       "tradesToday": 0,
       "tradesWeek": 0,
       "tradesAllTime": 0,
       "activity": {
-        "now": "QQQ: check break, see detail",
-        "detail": "14:51 ET: QQQ last 669.9, session high 669.93. Break bars: 19:45 669.81 288889 prior 669.78; 19:50 669.885 48442 prior 669.86",
-        "since": "2026-12-01T14:51:21-05:00",
-        "state": "done",
-        "next": "Window ends 15:00",
+        "now": "QQQ: no RVOL signal",
+        "detail": "Dec 1: QQQ RVOL breakout (paper) no valid signal; record unchanged 2 targets / 4 stops (next stop retires it).",
+        "since": "2026-12-01T16:45:28-05:00",
+        "state": "idle",
+        "next": "Wed pre-market scout",
         "log": [
           "11:56 QQQ RVOL fail 0.60/0.58",
           "16:50 EOD review done",
@@ -101,7 +101,7 @@
       "id": "risk",
       "name": "Risk Manager",
       "role": "Runs risk_check.py before every order: per-bot budgets, auto-pauses, one bet per correlation group",
-      "status": "12:06 ET: CBRS and PCVX SIP-ORB blocked (paper-only). Desk 0/150 used, 0/4 open.",
+      "status": "risk_check --update Dec 1 EOD: no bot paused, desk 0/150 CAD used, 0/4 open. Blocked 2 paper-only SIP ORB ideas today.",
       "pnlToday": 0,
       "pnlWeek": 0.0,
       "pnlAllTime": 0.0,
@@ -112,23 +112,23 @@
       "rejectedWeek": 10,
       "rejectedAllTime": 25,
       "activity": {
-        "now": "Blocked 2 paper ideas",
-        "detail": "12:06 ET: CBRS and PCVX SIP-ORB blocked (paper-only). Desk 0/150 used, 0/4 open.",
-        "since": "2026-12-01T12:08:40-05:00",
+        "now": "No pauses; 0/150 used",
+        "detail": "risk_check --update Dec 1 EOD: no bot paused, desk 0/150 CAD used, 0/4 open. Blocked 2 paper-only SIP ORB ideas today.",
+        "since": "2026-12-01T16:45:28-05:00",
         "state": "done",
         "log": [
-          "16:50 risk update",
           "10:03 blocked TSLA, SMMT (paper-only)",
-          "16:55 risk update"
+          "16:55 risk update",
+          "16:45 risk update"
         ],
-        "next": "Intraday 9:45"
+        "next": "Wed 9:45 checks"
       }
     },
     {
       "id": "kiwi",
       "name": "Kiwi",
       "role": "Head of desk. Leads: sends each valid order to Questrade; K approves it in the app.",
-      "status": "3:15 close-out: no open positions or working orders in 0944; no trades today.",
+      "status": "Dec 1 review: 0 desk orders/fills in 0944; real 0.00 today/week, -24.61 all-time. Paper -23.90 CAD (SIP ORB, retired). No bot paused. QQC gap-and-go retired on the playbook.",
       "pnlToday": 0,
       "pnlWeek": 0,
       "pnlAllTime": 0,
@@ -136,39 +136,39 @@
       "tradesWeek": 0,
       "tradesAllTime": 0,
       "activity": {
-        "now": "Flat at close, no trades",
-        "detail": "3:15 close-out: no open positions or working orders in 0944; no trades today.",
-        "since": "2026-12-01T15:16:59-05:00",
+        "now": "EOD review: 0 trades, flat",
+        "detail": "Dec 1 review: 0 desk orders/fills in 0944; real 0.00 today/week, -24.61 all-time. Paper -23.90 CAD (SIP ORB, retired). No bot paused. QQC gap-and-go retired on the playbook.",
+        "since": "2026-12-01T16:45:28-05:00",
         "state": "done",
         "log": [
-          "09:12 pre-market scan done",
           "09:33 open check done",
-          "16:55 daily review"
+          "16:55 daily review",
+          "16:50 daily review done"
         ],
-        "next": "Daily review 4:30 PM"
+        "next": "Pre-market Wed 9:00"
       }
     },
     {
       "id": "quant",
       "name": "Quant Lab",
       "role": "Trades the 15-min ORB (paper again from Nov 24: long side negative OOS/live; shorts need the borrow agreement) and the Stocks-in-play ORB (paper); VWAP reclaim/loss is paper-only (retired); runs walk-forward tests",
-      "status": "12:06 ET: logged 2 late paper SIP-ORB ideas (CBRS long break 9:55, PCVX short break 10:05); paper-only, no orders.",
-      "pnlToday": 0,
+      "status": "Walk-forward ORB with Questrade 30-min bars to Dec 1: OOS +0.131R/53 (4/5 windows, 0 leaks); long -0.031R/22 stays paper, short +0.246R/31 paper (no borrow). Live params Nov -0.331R/7.",
+      "pnlToday": 0.0,
       "pnlWeek": 0.0,
       "pnlAllTime": -24.61,
       "tradesToday": 0,
       "tradesWeek": 0,
       "tradesAllTime": 2,
       "activity": {
-        "now": "ORB done; SIP no new break",
-        "detail": "12:06 ET: logged 2 late paper SIP-ORB ideas (CBRS long break 9:55, PCVX short break 10:05); paper-only, no orders.",
-        "since": "2026-12-01T12:23:25-05:00",
-        "state": "idle",
-        "next": "Next check 12:35",
+        "now": "ORB WF to Dec 1: +0.131R",
+        "detail": "Walk-forward ORB with Questrade 30-min bars to Dec 1: OOS +0.131R/53 (4/5 windows, 0 leaks); long -0.031R/22 stays paper, short +0.246R/31 paper (no borrow). Live params Nov -0.331R/7.",
+        "since": "2026-12-01T16:45:28-05:00",
+        "state": "done",
+        "next": "Pre-market Wed: SIP scout",
         "log": [
-          "10:40 XIU ORB fails RVOL",
           "10:55 AMZN/MSFT ORB fail RVOL",
-          "16:55 gapfade WF re-run"
+          "16:55 gapfade WF re-run",
+          "16:48 ORB walk-forward re-check"
         ]
       }
     },
@@ -176,7 +176,7 @@
       "id": "journal",
       "name": "Trade Journal",
       "role": "Logs every trade and keeps the stats (no trading)",
-      "status": "TSLA short -16.48 USD (-0.81R), SMMT long +31.28 USD (+1.20R) re-marked at the 4:00 PM close. Real: none.",
+      "status": "Dec 1 paper (5-min bars, 4 PM marks): CBRS long -13.95 USD (-0.65R), PCVX short -2.76 USD (-0.13R). Real: none. Week paper -2.73 CAD on 4.",
       "pnlToday": 0,
       "pnlWeek": 0,
       "pnlAllTime": 0,
@@ -184,15 +184,15 @@
       "tradesWeek": 0,
       "tradesAllTime": 0,
       "activity": {
-        "now": "No trades today",
-        "detail": "TSLA short -16.48 USD (-0.81R), SMMT long +31.28 USD (+1.20R) re-marked at the 4:00 PM close. Real: none.",
-        "since": "2026-12-01T15:16:59-05:00",
+        "now": "Paper scored: -23.90 CAD",
+        "detail": "Dec 1 paper (5-min bars, 4 PM marks): CBRS long -13.95 USD (-0.65R), PCVX short -2.76 USD (-0.13R). Real: none. Week paper -2.73 CAD on 4.",
+        "since": "2026-12-01T16:45:28-05:00",
         "state": "done",
-        "next": "Daily review 4:30 PM",
+        "next": "Log Wed ideas on time",
         "log": [
-          "16:55 ANT re-scored at 4 PM close",
           "16:50 journal updated",
-          "16:55 re-marked 4PM"
+          "16:55 re-marked 4PM",
+          "16:44 CBRS/PCVX resolved at 4 PM"
         ]
       }
     },
@@ -200,40 +200,40 @@
       "id": "options",
       "name": "Options Desk",
       "role": "Trades defined-risk debit spreads (max loss $40)",
-      "status": "Debit spreads only express another bot's valid signal; none this run",
-      "pnlToday": 0,
+      "status": "Dec 1: no live underlying signal to express; 0 spreads.",
+      "pnlToday": 0.0,
       "pnlWeek": 0.0,
       "pnlAllTime": 0.0,
       "tradesToday": 0,
       "tradesWeek": 0,
       "tradesAllTime": 0,
       "activity": {
-        "now": "Window closed 14:30",
-        "detail": "Debit spreads only express another bot's valid signal; none this run",
-        "since": "2026-12-01T14:41:00-05:00",
+        "now": "0 spreads today",
+        "detail": "Dec 1: no live underlying signal to express; 0 spreads.",
+        "since": "2026-12-01T16:45:28-05:00",
         "state": "idle",
         "log": [
           "14:35 window closed, 0 spreads",
           "09:59 no live underlying signal",
           "16:50 EOD"
         ],
-        "next": "Tomorrow 10:00"
+        "next": "Wed 10:00"
       }
     }
   ],
   "account": {
-    "equity": 130.24,
-    "buyingPower": 126.42,
+    "equity": 127.37,
+    "buyingPower": 123.48,
     "currency": "CAD",
     "maxRiskPerTrade": 40,
     "openPositions": 0,
     "accountLabel": "Questrade margin",
     "accountLast4": "0944",
-    "asOf": "2026-12-01T09:31:00-05:00",
+    "asOf": "2026-12-01T16:45:00-05:00",
     "dailyLossStop": 150,
     "maxOpenPositions": 4,
-    "buyingPowerUSD": 86.6,
-    "note": "Questrade 0944 at 9:31 ET Dec 1: combined equity 130.24 CAD (cash 300.00 CAD / -118.90 USD), buying power 126.42 CAD combined. 0 positions, 0 open orders. Still the low cash reading after the open (Nov 30's pre-market 280 CAD reading cleared to 2,500 CAD later)."
+    "buyingPowerUSD": 84.59,
+    "note": "Questrade 0944 after the close Dec 1 (portfolio read ~4:45 PM ET): combined equity 127.37 CAD (cash 300.00 CAD / -120.91 USD), buying power 123.48 CAD combined (84.59 USD). 0 positions, 0 open orders, 0 order instructions and 0 posted activities today. Buying power has stayed at the low reading all day (was 2,326.77 CAD Nov 30 after the open); unexplained by posted activity."
   },
   "todayTrade": {
     "symbol": "-",
@@ -246,8 +246,8 @@
     "projected": 0,
     "projectedNet": 0,
     "maxLossNet": 0,
-    "status": "Mon Nov 30: no desk orders and no fills. Paper: TSLA short -0.81R, SMMT long +1.20R (retired SIP ORB, 4:00 PM marks).",
-    "condition": "Buying power 2,326.77 CAD combined. Shorts stay paper until K accepts the Questrade borrow agreement."
+    "status": "Tue Dec 1: no desk orders and no fills. Paper: CBRS long -0.65R (-19.95 CAD), PCVX short -0.13R (-3.95 CAD) (retired SIP ORB, late-logged, 4:00 PM marks).",
+    "condition": "Buying power only 123.48 CAD combined (84.59 USD) at the close. Shorts stay paper until K accepts the Questrade borrow agreement."
   },
   "watching": [
     {
@@ -345,7 +345,7 @@
       "trades": 53,
       "winRate": 62.3,
       "expectancyR": 0.131,
-      "note": "Already Quant Lab's live strategy in strategies.json (not new); added to the playbook board Nov 18 2026. Walk-forward on Questrade 30-min bars May 4 - Nov 18 2026 (walkforward-2026-11-18): OOS +0.131R on 53, positive in 4/5 windows; per ticker XIU +0.117 (12), QQC +0.324 (16), QQQ +0.246 (12), ZEB -0.201 (13, already dropped from the universe). Live params +0.049R on 42 OOS, but -0.323R on 6 in the Nov 2-18 window. Calm +0.186R (30) / volatile +0.059R (23). 2 journal trades (need 20); stays testing/live. | Nov 19 review (walkforward-2026-11-19, 30-min bars to Nov 19): OOS unchanged +0.131R on 53, 4/5 windows, 0 look-ahead leaks; calm +0.186R (30) / volatile +0.059R (23). Forward record negative: journal QQC +0.565R, MSFT -1.009R (order expired unapproved; would have stopped 10:15-10:30) = -0.22R on 2; live params -0.323R on 6 in the Nov window. DEMOTED to paper only by Kiwi (rule: demote anything negative live). Back live after 20 paper trades with positive avg R + positive OOS. | Nov 20 review (walkforward-2026-11-20 (30-min bars to Nov 20; daily to Nov 19, Nov 20 daily candle not yet published)): OOS unchanged +0.131R on 53, 4/5 windows, 0 leaks. Forward: 2 paper shorts hit target today (QQQ +1.82R / +49.25 CAD, NVDA +2.03R / +61.92 CAD); journal ORB now 5 ideas avg +0.48R. Stays paper (5 of 20 paper trades needed). | Nov 23 (Kiwi): re-enabled for LONGS only, effective immediately, after K said there hasn't been a trade for too long. Same $40 CAD max risk, same trend filter and other rules. Shorts stay paper until the Questrade borrow agreement is accepted in Edge. Still testing (5 of 20 journal trades). | Nov 23 EOD review (walkforward-2026-11-23, 30-min bars to Nov 23): OOS unchanged +0.131R on 53, 4/5 windows, 0 leaks (no new 30-min-proxy trade on Nov 23). Side split: LONGS -0.031R on 22 (positive in 1/4 windows; calm +0.039/15, volatile -0.182/7; QQC +0.361/8, QQQ +0.036/5, XIU -0.487/3, ZEB -0.382/6), SHORTS +0.246R on 31 (calm +0.333/15, volatile +0.164/16). Journal: 6 ideas avg +0.525R (shorts +1.47R on 3, longs -0.42R on 3; today QQQ -0.10R, NVDA -0.15R paper, found late at 12:13 ET). DEMOTED back to paper for longs by Kiwi (negative OOS + live on the long side). 6 of 20 journal trades. | Nov 24: no ORB signal. QQQ up-break 9:55 bar failed the trend filter (open 640.05 < prior close 650.88) and RVOL ~1.0; down-break 10:25 bar RVOL ~1.25 < 1.5; NVDA down-break RVOL < 1. Stays paper. | Nov 27 walk-forward (data to Nov 26): OOS +0.131R on 53 trades, 4/5 windows; only 4 journal trades (need 20); stays paper."
+      "note": "Already Quant Lab's live strategy in strategies.json (not new); added to the playbook board Nov 18 2026. Walk-forward on Questrade 30-min bars May 4 - Nov 18 2026 (walkforward-2026-11-18): OOS +0.131R on 53, positive in 4/5 windows; per ticker XIU +0.117 (12), QQC +0.324 (16), QQQ +0.246 (12), ZEB -0.201 (13, already dropped from the universe). Live params +0.049R on 42 OOS, but -0.323R on 6 in the Nov 2-18 window. Calm +0.186R (30) / volatile +0.059R (23). 2 journal trades (need 20); stays testing/live. | Nov 19 review (walkforward-2026-11-19, 30-min bars to Nov 19): OOS unchanged +0.131R on 53, 4/5 windows, 0 look-ahead leaks; calm +0.186R (30) / volatile +0.059R (23). Forward record negative: journal QQC +0.565R, MSFT -1.009R (order expired unapproved; would have stopped 10:15-10:30) = -0.22R on 2; live params -0.323R on 6 in the Nov window. DEMOTED to paper only by Kiwi (rule: demote anything negative live). Back live after 20 paper trades with positive avg R + positive OOS. | Nov 20 review (walkforward-2026-11-20 (30-min bars to Nov 20; daily to Nov 19, Nov 20 daily candle not yet published)): OOS unchanged +0.131R on 53, 4/5 windows, 0 leaks. Forward: 2 paper shorts hit target today (QQQ +1.82R / +49.25 CAD, NVDA +2.03R / +61.92 CAD); journal ORB now 5 ideas avg +0.48R. Stays paper (5 of 20 paper trades needed). | Nov 23 (Kiwi): re-enabled for LONGS only, effective immediately, after K said there hasn't been a trade for too long. Same $40 CAD max risk, same trend filter and other rules. Shorts stay paper until the Questrade borrow agreement is accepted in Edge. Still testing (5 of 20 journal trades). | Nov 23 EOD review (walkforward-2026-11-23, 30-min bars to Nov 23): OOS unchanged +0.131R on 53, 4/5 windows, 0 leaks (no new 30-min-proxy trade on Nov 23). Side split: LONGS -0.031R on 22 (positive in 1/4 windows; calm +0.039/15, volatile -0.182/7; QQC +0.361/8, QQQ +0.036/5, XIU -0.487/3, ZEB -0.382/6), SHORTS +0.246R on 31 (calm +0.333/15, volatile +0.164/16). Journal: 6 ideas avg +0.525R (shorts +1.47R on 3, longs -0.42R on 3; today QQQ -0.10R, NVDA -0.15R paper, found late at 12:13 ET). DEMOTED back to paper for longs by Kiwi (negative OOS + live on the long side). 6 of 20 journal trades. | Nov 24: no ORB signal. QQQ up-break 9:55 bar failed the trend filter (open 640.05 < prior close 650.88) and RVOL ~1.0; down-break 10:25 bar RVOL ~1.25 < 1.5; NVDA down-break RVOL < 1. Stays paper. | Nov 27 walk-forward (data to Nov 26): OOS +0.131R on 53 trades, 4/5 windows; only 4 journal trades (need 20); stays paper. | Dec 1 re-check (Questrade 30-min bars to Dec 1, walkforward-orb-2026-12-01): OOS unchanged +0.131R on 53, 4/5 windows, 0 leaks; by side long -0.031R/22, short +0.246R/31; live params +0.039R/43 (Nov -0.331R/7). Stays paper (longs negative OOS; shorts need the Edge borrow agreement; 4 of 20 journal trades)."
     },
     {
       "name": "Stocks-in-play 15-min ORB (Quant Lab, scout Whale Tracker)",
@@ -353,7 +353,7 @@
       "trades": 12,
       "winRate": 75.0,
       "expectancyR": 0.542,
-      "note": "Re-run Nov 9 2026 EOD on the Nov 2 pilot data (AMD/RIVN/SOFI): 12 trades, +0.542R net, but that is one in-sample window, not out-of-sample, so it stays 'testing' with small live size. Live/paper record: Nov 3 +2.08R; Nov 9 NVDA +0.14R (paper, not sent), UAL taken 7 @ 120.66, still open overnight (stop expired at 4 PM, close-out failed). Needs out-of-sample walk-forward and 20 trades before 'active'. Nov 10: 4 signals (AAON, RKLB long; QBTS, SANM short), AAON and RKLB sent but not approved; all 4 held to the 4 PM exit, none hit stop or target: paper net AAON -2.08, QBTS +1.08, SANM -2.42, RKLB +4.75 USD (+1.33 USD total). UAL from Nov 9 still held (7 sh). Nov 11 forward check (not sent, gate on; Questrade 15-min bars, stop-first, 15:15 exit, 0.02%/side slip): CRWV long +0.74R, AMD short -1.01R, INTC no entry; -0.27R on 2. Nov 12 forward check (not sent, gate on; 15-min bars, stop-first, 15:15 exit): NVDA long +0.09R, NBIS long -0.39R, AMD long +0.25R; -0.05R on 3. Forward checks so far: -0.32R on 5. UAL (Nov 9) is now about -2.9R open because no exit or stop was approved. Nov 13: UAL finally sold 3:22 PM ET at 111.08 (approved): -67.05 USD / -95.59 CAD real, -2.94R vs the planned 1R. Nov 13 forward check (not sent, gate on; 15-min bars, first-candle direction, stop-first, 15:15 exit): MOD short +0.02R, CBRS short -0.29R, NVDA short -0.11R; -0.38R on 3. Forward checks now -0.70R on 8. DEMOTED to paper only by Kiwi Nov 13: live record negative. Back to live only after 20 paper trades with positive average R plus an out-of-sample test. Nov 16 forward check (paper only): NVDA and LHX both opened up and never broke the 15-min high -> 0 entries; forward record still -0.70R on 8. | Nov 17 paper: LITE +0.41R, NVDA +0.63R (late log). Journal SIP ORB 15-min: 8 scored, avg -0.20R; stays paper. | Nov 18 review: NBIS and CRWV shorts triggered on the 9:45 bar but were never logged; checked on Questrade 5-min bars they would have hit the 15:15 time stop: NBIS -0.73R, CRWV -0.30R (-36.61 CAD after fees). Forward record now -1.73R on 10 (not journaled); stays paper. New rule: every intraday run logs SIP ORB breaks at once. | Nov 19 paper: STX long -1.15R, WDC long -1.09R (both logged late at 10:14, both stopped ~12:00 ET). Paper since the Nov 13 demotion: 4 trades, avg -0.29R (LITE +0.41, NVDA +0.65, STX -1.15, WDC -1.09); 4 of the 20 needed, negative; stays paper. | Nov 20: paper NVDA short target +1.94R (+67.79 CAD), ANT short flat at 4:00 PM close 88.44 -0.58R (-18.48 CAD; re-scored from the 3:18 PM 87.68 mark). Journal SIP 13 ideas avg -0.03R. Stays paper (no OOS test, record not positive). | Nov 23: 3 paper shorts (MU stop -0.79R, NBIS +0.00R, CRWV -0.44R at the 4:00 PM close; -40.97 CAD). Journal SIP 16 ideas avg -0.10R. Stays paper. | Nov 24: 3 paper ideas, all time exits at the 4:00 PM close (Questrade 5-min bars; the 3:17 PM close-out had marked them at ~3:17 prices, +3.36 CAD): DLTR long +0.06R (+1.76 CAD), NVDA short -0.39R (-13.78 CAD), HPE short -0.11R (-4.32 CAD; debate VETO). Journal SIP 19 scored, avg -0.11R. Stays paper (no OOS test, forward record negative). | Nov 25: 3 paper shorts (NVDA, MU, SNDK) all stopped in the 9:55-10:00 bars after logging late at 9:59 (break bars 9:40-9:45): -42.68 CAD. Journal SIP total 22 scored, about -0.15R; stays paper. | Nov 27: MRVL short stopped (-0.90R, -21.29 USD) and LITE short flat at the 1:00 PM close 514.84 (-0.94R, -23.22 USD), both logged late 10:07 ET. Journal SIP 24 scored, avg -0.21R. RETIRED by Kiwi Nov 27 (20+ trades, negative); no new alerts. | Nov 30 (retired, paper-only, logged late 10:00): TSLA short flat at 4:00 PM 413.46 (-0.81R, -16.48 USD), SMMT long flat at 4:00 PM 20.40 (+1.20R, +31.28 USD); stop/target not touched. Corrected from 3:20 PM early marks to the 4:00 PM rule. Stays retired."
+      "note": "Re-run Nov 9 2026 EOD on the Nov 2 pilot data (AMD/RIVN/SOFI): 12 trades, +0.542R net, but that is one in-sample window, not out-of-sample, so it stays 'testing' with small live size. Live/paper record: Nov 3 +2.08R; Nov 9 NVDA +0.14R (paper, not sent), UAL taken 7 @ 120.66, still open overnight (stop expired at 4 PM, close-out failed). Needs out-of-sample walk-forward and 20 trades before 'active'. Nov 10: 4 signals (AAON, RKLB long; QBTS, SANM short), AAON and RKLB sent but not approved; all 4 held to the 4 PM exit, none hit stop or target: paper net AAON -2.08, QBTS +1.08, SANM -2.42, RKLB +4.75 USD (+1.33 USD total). UAL from Nov 9 still held (7 sh). Nov 11 forward check (not sent, gate on; Questrade 15-min bars, stop-first, 15:15 exit, 0.02%/side slip): CRWV long +0.74R, AMD short -1.01R, INTC no entry; -0.27R on 2. Nov 12 forward check (not sent, gate on; 15-min bars, stop-first, 15:15 exit): NVDA long +0.09R, NBIS long -0.39R, AMD long +0.25R; -0.05R on 3. Forward checks so far: -0.32R on 5. UAL (Nov 9) is now about -2.9R open because no exit or stop was approved. Nov 13: UAL finally sold 3:22 PM ET at 111.08 (approved): -67.05 USD / -95.59 CAD real, -2.94R vs the planned 1R. Nov 13 forward check (not sent, gate on; 15-min bars, first-candle direction, stop-first, 15:15 exit): MOD short +0.02R, CBRS short -0.29R, NVDA short -0.11R; -0.38R on 3. Forward checks now -0.70R on 8. DEMOTED to paper only by Kiwi Nov 13: live record negative. Back to live only after 20 paper trades with positive average R plus an out-of-sample test. Nov 16 forward check (paper only): NVDA and LHX both opened up and never broke the 15-min high -> 0 entries; forward record still -0.70R on 8. | Nov 17 paper: LITE +0.41R, NVDA +0.63R (late log). Journal SIP ORB 15-min: 8 scored, avg -0.20R; stays paper. | Nov 18 review: NBIS and CRWV shorts triggered on the 9:45 bar but were never logged; checked on Questrade 5-min bars they would have hit the 15:15 time stop: NBIS -0.73R, CRWV -0.30R (-36.61 CAD after fees). Forward record now -1.73R on 10 (not journaled); stays paper. New rule: every intraday run logs SIP ORB breaks at once. | Nov 19 paper: STX long -1.15R, WDC long -1.09R (both logged late at 10:14, both stopped ~12:00 ET). Paper since the Nov 13 demotion: 4 trades, avg -0.29R (LITE +0.41, NVDA +0.65, STX -1.15, WDC -1.09); 4 of the 20 needed, negative; stays paper. | Nov 20: paper NVDA short target +1.94R (+67.79 CAD), ANT short flat at 4:00 PM close 88.44 -0.58R (-18.48 CAD; re-scored from the 3:18 PM 87.68 mark). Journal SIP 13 ideas avg -0.03R. Stays paper (no OOS test, record not positive). | Nov 23: 3 paper shorts (MU stop -0.79R, NBIS +0.00R, CRWV -0.44R at the 4:00 PM close; -40.97 CAD). Journal SIP 16 ideas avg -0.10R. Stays paper. | Nov 24: 3 paper ideas, all time exits at the 4:00 PM close (Questrade 5-min bars; the 3:17 PM close-out had marked them at ~3:17 prices, +3.36 CAD): DLTR long +0.06R (+1.76 CAD), NVDA short -0.39R (-13.78 CAD), HPE short -0.11R (-4.32 CAD; debate VETO). Journal SIP 19 scored, avg -0.11R. Stays paper (no OOS test, forward record negative). | Nov 25: 3 paper shorts (NVDA, MU, SNDK) all stopped in the 9:55-10:00 bars after logging late at 9:59 (break bars 9:40-9:45): -42.68 CAD. Journal SIP total 22 scored, about -0.15R; stays paper. | Nov 27: MRVL short stopped (-0.90R, -21.29 USD) and LITE short flat at the 1:00 PM close 514.84 (-0.94R, -23.22 USD), both logged late 10:07 ET. Journal SIP 24 scored, avg -0.21R. RETIRED by Kiwi Nov 27 (20+ trades, negative); no new alerts. | Nov 30 (retired, paper-only, logged late 10:00): TSLA short flat at 4:00 PM 413.46 (-0.81R, -16.48 USD), SMMT long flat at 4:00 PM 20.40 (+1.20R, +31.28 USD); stop/target not touched. Corrected from 3:20 PM early marks to the 4:00 PM rule. Stays retired. | Dec 1: paper record 28 scored, avg -0.20R (CBRS -0.65R, PCVX -0.13R today, late-logged, 4:00 PM marks). Stays retired."
     },
     {
       "name": "QQQ relative-volume breakout (Whale Tracker)",
@@ -421,22 +421,26 @@
     },
     {
       "name": "QQC gap-and-go (base)",
-      "status": "testing",
+      "status": "retired",
       "trades": 167,
       "winRate": 38.3,
       "expectancyR": -0.137,
-      "note": "Negative over 2 yrs"
+      "note": "Negative over 2 yrs | Retired Dec 1 2026 by Kiwi (daily review): negative after fees over the full sample (-0.137R on 167); no bot trades it."
     },
     {
       "name": "QQC gap-and-go, enter after 10:00",
-      "status": "testing",
+      "status": "retired",
       "trades": 33,
       "winRate": 54.5,
       "expectancyR": -0.051,
-      "note": "+$22.60 last 6 mo, small sample"
+      "note": "+$22.60 last 6 mo, small sample | Retired Dec 1 2026 by Kiwi (daily review): negative after fees over the full sample (-0.051R on 33); no bot trades it."
     }
   ],
   "deskLog": [
+    {
+      "date": "Dec 1",
+      "text": "EOD review: 0 desk order instructions, 0 orders, 0 fills in 0944 (order history newest = K's manual NVDA sell Nov 27; 0 posted activities); real P&L 0.00 CAD (week 0.00, 0 trades; all-time -24.61 CAD, 2 trades). Paper after fees -23.90 CAD (all Quant Lab, retired SIP ORB, logged late at 12:08 ET so scored from loggedPrice on Questrade 5-min bars, no stop/target touched, 4:00 PM marks): CBRS long 123.63->116.76 -13.95 USD/-19.95 CAD (-0.65R), PCVX short 49.32->50.00 -2.76 USD/-3.95 CAD (-0.13R). Week paper -2.73 CAD on 4. risk_check --update: no bot paused, desk 0/150 used. Tuesday test: ORB walk-forward with 30-min bars extended to Dec 1: OOS +0.131R on 53 (4/5 windows, 0 leaks), long side -0.031R/22 (stays paper), short +0.246R/31 (paper: no borrow agreement), live params Nov -0.331R/7. Playbook: QQC gap-and-go base (-0.137R/167) and after-10:00 (-0.051R/33) retired. Regime: all 49 scored ideas still tagged volatile (+0.045R avg), 0 calm, so no split yet. Account: equity 127.37 CAD, BP 123.48 CAD."
+    },
     {
       "date": "Nov 30",
       "text": "EOD review: 0 desk order instructions, 0 fills in 0944, real P&L 0.00 CAD (week 0.00, all-time -24.61). Paper: 2 retired Stocks-in-play ORB ideas (Quant Lab) re-marked at the 4:00 PM close per the rule (the 3:20 PM close-out had marked them early): TSLA short -16.48 USD (-0.81R), SMMT long +31.28 USD (+1.20R); net +21.17 CAD after fees. No stop or target touched (checked on Questrade 5-min bars). risk_check --update: no bot paused. Gap-fade walk-forward re-run unchanged (XIU +0.021R 2/5, SOFI +0.391R 5/5, HXT +0.055R 3/5; 0 leaks). Account buying power back to 2,326.77 CAD. Regime: all 51 scored journal ideas are tagged volatile (+0.06R avg), so no calm/volatile split yet. Fix for tomorrow: the close-out routine leaves paper ideas open for the 4:00 PM mark."
@@ -675,7 +679,7 @@
   "desk": {
     "strategiesTested": 9,
     "variantsTested": 196,
-    "tradesJournaled": 51,
+    "tradesJournaled": 53,
     "sourcesWatched": 7,
     "daysRunning": 15
   },
@@ -739,7 +743,7 @@
   "paper": {
     "currency": "CAD",
     "basis": "net of fees, resolved ideas only",
-    "updated": "2026-12-01T12:08:27-05:00",
+    "updated": "2026-12-01T16:45:16-05:00",
     "ideasLogged": 53,
     "byDate": {
       "2026-11-02": {
@@ -873,11 +877,11 @@
         "taken": 0
       },
       "2026-12-01": {
-        "net": 0.0,
+        "net": -23.9,
         "ideas": 2,
-        "resolved": 0,
-        "open": 2,
-        "filled": 0,
+        "resolved": 2,
+        "open": 0,
+        "filled": 2,
         "wins": 0,
         "real": 0.0,
         "taken": 0
@@ -1125,49 +1129,49 @@
   ],
   "watchlistUpdated": "2026-12-01T15:53:09-05:00",
   "scorecard": {
-    "updated": "2026-11-30T16:51:22-05:00",
+    "updated": "2026-12-01T16:45:16-05:00",
     "currency": "CAD",
     "basis": "net of Questrade fees (data.json fees); R = P&L / planned risk",
     "week": {
-      "ideas": 2,
+      "ideas": 4,
       "open": 0,
       "paper": {
-        "trades": 2,
+        "trades": 4,
         "noFill": 0,
         "wins": 1,
-        "losses": 1,
-        "winRate": 50.0,
+        "losses": 3,
+        "winRate": 25.0,
         "avgWin": 44.73,
-        "avgLoss": -23.56,
-        "expectancyR": 0.195,
-        "netPnl": 21.17,
+        "avgLoss": -15.82,
+        "expectancyR": -0.098,
+        "netPnl": -2.73,
         "bestStrategy": {
           "name": "Stocks-in-play ORB",
-          "trades": 2,
+          "trades": 4,
           "wins": 1,
-          "netPnl": 21.17,
-          "winRate": 50.0,
-          "expectancyR": 0.195
+          "netPnl": -2.73,
+          "winRate": 25.0,
+          "expectancyR": -0.098
         },
         "worstStrategy": null,
         "byStrategy": [
           {
             "name": "Stocks-in-play ORB",
-            "trades": 2,
+            "trades": 4,
             "wins": 1,
-            "netPnl": 21.17,
-            "winRate": 50.0,
-            "expectancyR": 0.195
+            "netPnl": -2.73,
+            "winRate": 25.0,
+            "expectancyR": -0.098
           }
         ],
         "byBot": [
           {
             "name": "quant",
-            "trades": 2,
+            "trades": 4,
             "wins": 1,
-            "netPnl": 21.17,
-            "winRate": 50.0,
-            "expectancyR": 0.195
+            "netPnl": -2.73,
+            "winRate": 25.0,
+            "expectancyR": -0.098
           }
         ]
       },
@@ -1180,18 +1184,18 @@
       "title": "Week of Nov 30 - Dec 4, 2026"
     },
     "allTime": {
-      "ideas": 51,
+      "ideas": 53,
       "open": 0,
       "paper": {
-        "trades": 47,
+        "trades": 49,
         "noFill": 4,
         "wins": 21,
-        "losses": 26,
-        "winRate": 44.7,
+        "losses": 28,
+        "winRate": 42.9,
         "avgWin": 29.01,
-        "avgLoss": -18.75,
-        "expectancyR": 0.064,
-        "netPnl": 121.73,
+        "avgLoss": -18.26,
+        "expectancyR": 0.045,
+        "netPnl": 97.83,
         "bestStrategy": {
           "name": "Opening-range breakout (15-min)",
           "trades": 4,
@@ -1291,11 +1295,11 @@
           },
           {
             "name": "Stocks-in-play ORB",
-            "trades": 8,
+            "trades": 10,
             "wins": 2,
-            "netPnl": -16.18,
-            "winRate": 25.0,
-            "expectancyR": -0.073
+            "netPnl": -40.08,
+            "winRate": 20.0,
+            "expectancyR": -0.136
           },
           {
             "name": "Stocks-in-play 15-min opening-range breakout",
@@ -1333,11 +1337,11 @@
           },
           {
             "name": "quant",
-            "trades": 34,
+            "trades": 36,
             "wins": 15,
-            "netPnl": -20.43,
-            "winRate": 44.1,
-            "expectancyR": 0.022
+            "netPnl": -44.33,
+            "winRate": 41.7,
+            "expectancyR": -0.001
           }
         ]
       },
@@ -1443,7 +1447,7 @@
   ],
   "riskBudgets": {
     "date": "2026-12-01",
-    "updated": "2026-12-01T15:11:30-05:00",
+    "updated": "2026-12-01T16:42:35-05:00",
     "bots": {
       "scanner": {
         "budget": 50,

@@ -1,68 +1,68 @@
 {
   "version": 1,
-  "updated": "2026-12-01T15:53:09-05:00",
+  "updated": "2026-12-01T16:45:35-05:00",
   "date": "2026-12-01",
   "isoWeek": "2026-W49",
-  "marketOpen": true,
+  "marketOpen": false,
   "currency": "CAD",
   "basis": "hypothetical, net of Questrade fees (data.json fees: $0 commission, SEC fee on US sells, 1.5% FX on USD P&L), USD at fees.usdcad.rate; late-logged ideas scored from loggedPrice; final = journal paper result, unrealized = marked to the latest data.json watchlist price",
   "usdcad": 1.4298,
   "totals": {
     "today": {
-      "net": 0.0,
-      "final": 0.0,
+      "net": -23.9,
+      "final": -23.9,
       "unrealized": 0.0,
       "ideas": 2,
-      "scored": 0,
-      "open": 0,
-      "notTriggered": 0,
-      "pending": 2,
-      "wins": 0,
-      "losses": 0
-    },
-    "week": {
-      "net": 21.17,
-      "final": 21.17,
-      "unrealized": 0.0,
-      "ideas": 4,
       "scored": 2,
       "open": 0,
       "notTriggered": 0,
-      "pending": 2,
+      "pending": 0,
+      "wins": 0,
+      "losses": 2
+    },
+    "week": {
+      "net": -2.73,
+      "final": -2.73,
+      "unrealized": 0.0,
+      "ideas": 4,
+      "scored": 4,
+      "open": 0,
+      "notTriggered": 0,
+      "pending": 0,
       "wins": 1,
-      "losses": 1
+      "losses": 3
     },
     "allTime": {
-      "net": 151.12,
-      "final": 151.12,
+      "net": 127.22,
+      "final": 127.22,
       "unrealized": 0.0,
       "ideas": 51,
-      "scored": 45,
+      "scored": 47,
       "open": 0,
       "notTriggered": 4,
-      "pending": 2,
+      "pending": 0,
       "wins": 20,
-      "losses": 25
+      "losses": 27
     }
   },
   "byBot": {
     "quant": {
       "today": {
-        "net": 0.0,
+        "net": -23.9,
         "ideas": 2,
-        "scored": 0,
-        "open": 0
-      },
-      "week": {
-        "net": 21.17,
-        "ideas": 4,
         "scored": 2,
         "open": 0
       },
+      "week": {
+        "net": -2.73,
+        "ideas": 4,
+        "scored": 4,
+        "open": 0
+      },
       "allTime": {
-        "net": 8.96,
+        "net": -14.94,
         "ideas": 34,
-        "scored": 32,
+        "scored": 34,
         "open": 0
       }
     },
@@ -173,12 +173,13 @@
       "loggedPrice": 49.32,
       "paperEntry": 49.32,
       "why": "paper-only",
-      "state": "pending",
-      "outcome": null,
-      "note": "not scored yet (journal has no result; no triggered watchlist price)",
-      "exit": null,
-      "net": 0.0,
-      "netCAD": 0.0
+      "state": "final",
+      "outcome": "time",
+      "exit": 50.0,
+      "fees": 0.0449,
+      "net": -2.76,
+      "netCAD": -3.95,
+      "resolvedAt": "2026-12-01T16:42:32-05:00"
     },
     {
       "id": "2026-12-01-CBRS-1",
@@ -198,12 +199,13 @@
       "loggedPrice": 123.63,
       "paperEntry": 123.63,
       "why": "paper-only",
-      "state": "pending",
-      "outcome": null,
-      "note": "not scored yet (journal has no result; no triggered watchlist price)",
-      "exit": null,
-      "net": 0.0,
-      "netCAD": 0.0
+      "state": "final",
+      "outcome": "time",
+      "exit": 116.76,
+      "fees": 0.2109,
+      "net": -13.95,
+      "netCAD": -19.95,
+      "resolvedAt": "2026-12-01T16:42:32-05:00"
     },
     {
       "id": "2026-11-30-TSLA-1",
