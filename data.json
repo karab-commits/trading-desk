@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "Tue Dec 1, 2026 10:02 AM ET",
+  "lastUpdated": "Tue Dec 1, 2026 10:12 AM ET",
   "deskName": "K's AI Trading Desk",
   "tickers": [
     {
@@ -53,7 +53,7 @@
       "id": "news",
       "name": "News Desk",
       "role": "Trades fresh news-catalyst momentum · devil's-advocate debate before every entry (veto only)",
-      "status": "CBRS Reuters 8:31 AM, RBRK 4:27 AM: >60 min before signal; RBRK above VWAP. No signal",
+      "status": "10:12 X news scan (8 stories): no fresh company headline with a valid pullback setup",
       "pnlToday": 0,
       "pnlWeek": 0.0,
       "pnlAllTime": 0.0,
@@ -61,9 +61,9 @@
       "tradesWeek": 0,
       "tradesAllTime": 0,
       "activity": {
-        "now": "CBRS/RBRK: stale news",
-        "detail": "CBRS Reuters 8:31 AM, RBRK 4:27 AM: >60 min before signal; RBRK above VWAP. No signal",
-        "since": "2026-12-01T10:01:56-05:00",
+        "now": "No fresh catalyst <60m",
+        "detail": "10:12 X news scan (8 stories): no fresh company headline with a valid pullback setup",
+        "since": "2026-12-01T10:12:27-05:00",
         "state": "done",
         "log": [
           "11:56 news: 0 signals",
@@ -77,7 +77,7 @@
       "id": "whale",
       "name": "Whale Tracker",
       "role": "Stocks-in-play scout for Quant Lab (RVOL >= 2 / news catalyst morning list); QQQ RVOL breakout is PAPER ONLY from Nov 16 (rest retired Nov 2)",
-      "status": "No closed 10:00+ bar yet; SIP ORB retired",
+      "status": "10:00 & 10:05 bars closed below session high 666.66; no RVOL breakout (paper)",
       "pnlToday": 0,
       "pnlWeek": 0.0,
       "pnlAllTime": 0.0,
@@ -85,10 +85,10 @@
       "tradesWeek": 0,
       "tradesAllTime": 0,
       "activity": {
-        "now": "QQQ RVOL: from 10:00",
-        "detail": "No closed 10:00+ bar yet; SIP ORB retired",
-        "since": "2026-12-01T10:01:58-05:00",
-        "state": "waiting",
+        "now": "QQQ: no new high",
+        "detail": "10:00 & 10:05 bars closed below session high 666.66; no RVOL breakout (paper)",
+        "since": "2026-12-01T10:12:28-05:00",
+        "state": "done",
         "next": "Intraday 9:45",
         "log": [
           "11:56 QQQ RVOL fail 0.60/0.58",
@@ -128,7 +128,7 @@
       "id": "kiwi",
       "name": "Kiwi",
       "role": "Head of desk. Leads: sends each valid order to Questrade; K approves it in the app.",
-      "status": "No valid live signals; watchlist prices refreshed",
+      "status": "No valid live signals; account flat; watchlist refreshed",
       "pnlToday": 0,
       "pnlWeek": 0,
       "pnlAllTime": 0,
@@ -136,9 +136,9 @@
       "tradesWeek": 0,
       "tradesAllTime": 0,
       "activity": {
-        "now": "10:00 run: 0 orders",
-        "detail": "No valid live signals; watchlist prices refreshed",
-        "since": "2026-12-01T10:01:59-05:00",
+        "now": "10:12 run: 0 orders",
+        "detail": "No valid live signals; account flat; watchlist refreshed",
+        "since": "2026-12-01T10:12:28-05:00",
         "state": "done",
         "log": [
           "09:12 pre-market scan done",
@@ -152,7 +152,7 @@
       "id": "quant",
       "name": "Quant Lab",
       "role": "Trades the 15-min ORB (paper again from Nov 24: long side negative OOS/live; shorts need the borrow agreement) and the Stocks-in-play ORB (paper); VWAP reclaim/loss is paper-only (retired); runs walk-forward tests",
-      "status": "9 tickers scanned 9:45-10:00; breaks on SPY/QQQ/QQC/XIU/NVDA/AMZN/META all RVOL<1.5 (paper only anyway)",
+      "status": "10:12: AAPL/MSFT still inside OR; other breaks already failed RVOL (paper only)",
       "pnlToday": 0,
       "pnlWeek": 0.0,
       "pnlAllTime": -24.61,
@@ -160,9 +160,9 @@
       "tradesWeek": 0,
       "tradesAllTime": 2,
       "activity": {
-        "now": "ORB: no RVOL>=1.5",
-        "detail": "9 tickers scanned 9:45-10:00; breaks on SPY/QQQ/QQC/XIU/NVDA/AMZN/META all RVOL<1.5 (paper only anyway)",
-        "since": "2026-12-01T10:01:58-05:00",
+        "now": "ORB: AAPL/MSFT no break",
+        "detail": "10:12: AAPL/MSFT still inside OR; other breaks already failed RVOL (paper only)",
+        "since": "2026-12-01T10:12:28-05:00",
         "state": "done",
         "next": "OR check 9:45",
         "log": [
@@ -894,8 +894,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 52.46,
-      "priceTime": "2026-12-01T10:00:14-05:00",
+      "last": 52.33,
+      "priceTime": "2026-12-01T10:11:27-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -918,8 +918,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 94.68,
-      "priceTime": "2026-12-01T09:51:28-05:00",
+      "last": 94.45,
+      "priceTime": "2026-12-01T10:10:30-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -942,8 +942,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 13.875,
-      "priceTime": "2026-12-01T10:00:14-05:00",
+      "last": 13.785,
+      "priceTime": "2026-12-01T10:12:01-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -967,8 +967,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 125.2968,
-      "priceTime": "2026-12-01T10:00:14-05:00",
+      "last": 124.26,
+      "priceTime": "2026-12-01T10:12:02-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -992,8 +992,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 101.785,
-      "priceTime": "2026-12-01T10:00:13-05:00",
+      "last": 101.1,
+      "priceTime": "2026-12-01T10:12:01-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1016,8 +1016,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 52.96,
-      "priceTime": "2026-12-01T10:00:14-05:00",
+      "last": 51.9899,
+      "priceTime": "2026-12-01T10:12:01-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1040,8 +1040,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 159.28,
-      "priceTime": "2026-12-01T10:00:14-05:00",
+      "last": 157.33,
+      "priceTime": "2026-12-01T10:12:02-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1064,8 +1064,8 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 86.63,
-      "priceTime": "2026-12-01T10:00:14-05:00",
+      "last": 85.445,
+      "priceTime": "2026-12-01T10:12:02-05:00",
       "openPnl": null,
       "openPnlCAD": null
     },
@@ -1088,13 +1088,13 @@
       "netLossAtStop": null,
       "netProfitAtTargetCAD": null,
       "netLossAtStopCAD": null,
-      "last": 665.47,
-      "priceTime": "2026-12-01T10:00:14-05:00",
+      "last": 662.96,
+      "priceTime": "2026-12-01T10:12:02-05:00",
       "openPnl": null,
       "openPnlCAD": null
     }
   ],
-  "watchlistUpdated": "2026-12-01T10:01:55-05:00",
+  "watchlistUpdated": "2026-12-01T10:12:26-05:00",
   "scorecard": {
     "updated": "2026-11-30T16:51:22-05:00",
     "currency": "CAD",
@@ -1414,7 +1414,7 @@
   ],
   "riskBudgets": {
     "date": "2026-12-01",
-    "updated": "2026-12-01T09:59:50-05:00",
+    "updated": "2026-12-01T10:12:02-05:00",
     "bots": {
       "scanner": {
         "budget": 50,
