@@ -1,7 +1,7 @@
 {
  "_meta": {
   "version": 1,
-  "updated": "2026-12-01T16:45:35-05:00",
+  "updated": "2026-12-02T08:58:35-05:00",
   "tz": "America/Toronto",
   "note": "Real counts only, written by count.py and the desk scripts. Top-level YYYY-MM-DD keys -> bot id -> counters. _audits holds reconstructed past totals that are NOT part of any day, the per-bot bars or the 7-day average."
  },
@@ -5691,6 +5691,80 @@
     "items": [],
     "count": 0,
     "seen": []
+   },
+   "lastRun": null
+  }
+ },
+ "2026-12-02": {
+  "kiwi": {
+   "quotesCalls": 0,
+   "barCalls": 0,
+   "bars": 0,
+   "optionCalls": 0,
+   "optionContracts": 0,
+   "webSearches": 0,
+   "pagesFetched": 0,
+   "xSearches": 0,
+   "xPosts": 0,
+   "ideasGenerated": 0,
+   "ideasLogged": 0,
+   "ideasRejected": 0,
+   "ordersSent": 0,
+   "fills": 0,
+   "backtestVariants": 0,
+   "simulatedTrades": 0,
+   "runs": 1,
+   "symbolsQuoted": {
+    "unique": [],
+    "total": 0
+   },
+   "headlines": {
+    "items": [],
+    "count": 0,
+    "seen": []
+   },
+   "lastRun": "2026-12-02T08:58:35-05:00"
+  },
+  "news": {
+   "quotesCalls": 0,
+   "barCalls": 0,
+   "bars": 0,
+   "optionCalls": 0,
+   "optionContracts": 0,
+   "webSearches": 2,
+   "pagesFetched": 0,
+   "xSearches": 1,
+   "xPosts": 0,
+   "ideasGenerated": 0,
+   "ideasLogged": 0,
+   "ideasRejected": 0,
+   "ordersSent": 0,
+   "fills": 0,
+   "backtestVariants": 0,
+   "simulatedTrades": 0,
+   "runs": 0,
+   "symbolsQuoted": {
+    "unique": [],
+    "total": 0
+   },
+   "headlines": {
+    "items": [
+     {
+      "title": "Premarket movers: Nvidia slides, GitLab jumps, MongoDB sinks",
+      "url": "https://www.investing.com/news/stock-market-news/premarket-movers-nvidia-slides-gitlab-jumps-mongodb-sinks-5061287",
+      "time": "2026-12-02T07:27:00-05:00"
+     },
+     {
+      "title": "Futures Vault with Bank Earnings",
+      "url": "https://www.baystreet.ca/marketupdates/15583/Futures-Vault-with-Bank-Earnings",
+      "time": "2026-12-02T08:58:34-05:00"
+     }
+    ],
+    "count": 2,
+    "seen": [
+     "90c1944abfe3",
+     "8e2d68bbfd8c"
+    ]
    },
    "lastRun": null
   }
