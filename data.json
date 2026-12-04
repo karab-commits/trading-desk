@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "Wed Dec 2, 2026 4:49 PM ET",
+  "lastUpdated": "Fri Dec 4, 2026 5:13 PM ET",
   "deskName": "K's AI Trading Desk",
   "tickers": [
     {
@@ -184,9 +184,9 @@
       "tradesWeek": 0,
       "tradesAllTime": 0,
       "activity": {
-        "now": "Paper scored: -23.90 CAD",
+        "now": "Week 49 scorecard posted",
         "detail": "Dec 1 paper (5-min bars, 4 PM marks): CBRS long -13.95 USD (-0.65R), PCVX short -2.76 USD (-0.13R). Real: none. Week paper -2.73 CAD on 4.",
-        "since": "2026-12-01T16:45:28-05:00",
+        "since": "2026-12-04T17:13:33-05:00",
         "state": "done",
         "next": "Log Wed ideas on time",
         "log": [
@@ -747,7 +747,7 @@
   "paper": {
     "currency": "CAD",
     "basis": "net of fees, resolved ideas only",
-    "updated": "2026-12-02T16:49:47-05:00",
+    "updated": "2026-12-04T17:13:26-05:00",
     "ideasLogged": 53,
     "byDate": {
       "2026-11-02": {
@@ -895,7 +895,7 @@
   "watchlist": [],
   "watchlistUpdated": "2026-12-02T08:58:35-05:00",
   "scorecard": {
-    "updated": "2026-12-02T16:49:47-05:00",
+    "updated": "2026-12-04T17:13:26-05:00",
     "currency": "CAD",
     "basis": "net of Questrade fees (data.json fees); R = P&L / planned risk",
     "week": {
