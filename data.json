@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "Fri Dec 4, 2026 5:13 PM ET",
+  "lastUpdated": "Fri Dec 25, 2026 5:15 PM ET",
   "deskName": "K's AI Trading Desk",
   "tickers": [
     {
@@ -176,7 +176,7 @@
       "id": "journal",
       "name": "Trade Journal",
       "role": "Logs every trade and keeps the stats (no trading)",
-      "status": "Dec 1 paper (5-min bars, 4 PM marks): CBRS long -13.95 USD (-0.65R), PCVX short -2.76 USD (-0.13R). Real: none. Week paper -2.73 CAD on 4.",
+      "status": "Week of Dec 21-25: 0 ideas logged, 0 open. Paper and real: no scored trades. All-time paper +97.83 CAD over 49; real -24.61 CAD over 2. Questrade still signed out.",
       "pnlToday": 0,
       "pnlWeek": 0,
       "pnlAllTime": 0,
@@ -184,9 +184,9 @@
       "tradesWeek": 0,
       "tradesAllTime": 0,
       "activity": {
-        "now": "Week 49 scorecard posted",
-        "detail": "Dec 1 paper (5-min bars, 4 PM marks): CBRS long -13.95 USD (-0.65R), PCVX short -2.76 USD (-0.13R). Real: none. Week paper -2.73 CAD on 4.",
-        "since": "2026-12-04T17:13:33-05:00",
+        "now": "Week 52 scorecard posted",
+        "detail": "Week of Dec 21-25: 0 ideas logged, 0 open. Paper and real: no scored trades. All-time paper +97.83 CAD over 49; real -24.61 CAD over 2. Questrade still signed out.",
+        "since": "2026-12-25T17:15:08-05:00",
         "state": "done",
         "next": "Log Wed ideas on time",
         "log": [
@@ -747,7 +747,7 @@
   "paper": {
     "currency": "CAD",
     "basis": "net of fees, resolved ideas only",
-    "updated": "2026-12-04T17:13:26-05:00",
+    "updated": "2026-12-25T17:14:54-05:00",
     "ideasLogged": 53,
     "byDate": {
       "2026-11-02": {
@@ -895,59 +895,23 @@
   "watchlist": [],
   "watchlistUpdated": "2026-12-02T08:58:35-05:00",
   "scorecard": {
-    "updated": "2026-12-04T17:13:26-05:00",
+    "updated": "2026-12-25T17:14:54-05:00",
     "currency": "CAD",
     "basis": "net of Questrade fees (data.json fees); R = P&L / planned risk",
     "week": {
-      "ideas": 4,
+      "ideas": 0,
       "open": 0,
       "paper": {
-        "trades": 4,
-        "noFill": 0,
-        "wins": 1,
-        "losses": 3,
-        "winRate": 25.0,
-        "avgWin": 44.73,
-        "avgLoss": -15.82,
-        "expectancyR": -0.098,
-        "netPnl": -2.73,
-        "bestStrategy": {
-          "name": "Stocks-in-play ORB",
-          "trades": 4,
-          "wins": 1,
-          "netPnl": -2.73,
-          "winRate": 25.0,
-          "expectancyR": -0.098
-        },
-        "worstStrategy": null,
-        "byStrategy": [
-          {
-            "name": "Stocks-in-play ORB",
-            "trades": 4,
-            "wins": 1,
-            "netPnl": -2.73,
-            "winRate": 25.0,
-            "expectancyR": -0.098
-          }
-        ],
-        "byBot": [
-          {
-            "name": "quant",
-            "trades": 4,
-            "wins": 1,
-            "netPnl": -2.73,
-            "winRate": 25.0,
-            "expectancyR": -0.098
-          }
-        ]
+        "trades": 0,
+        "noFill": 0
       },
       "real": {
         "trades": 0
       },
-      "label": "2026-W49",
-      "from": "2026-11-30",
-      "to": "2026-12-06",
-      "title": "Week of Nov 30 - Dec 4, 2026"
+      "label": "2026-W52",
+      "from": "2026-12-21",
+      "to": "2026-12-27",
+      "title": "Week of Dec 21 - Dec 25, 2026"
     },
     "allTime": {
       "ideas": 53,
