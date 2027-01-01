@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "Fri Dec 25, 2026 5:15 PM ET",
+  "lastUpdated": "Fri Jan 1, 2027 5:08 PM ET",
   "deskName": "K's AI Trading Desk",
   "tickers": [
     {
@@ -176,7 +176,7 @@
       "id": "journal",
       "name": "Trade Journal",
       "role": "Logs every trade and keeps the stats (no trading)",
-      "status": "Week of Dec 21-25: 0 ideas logged, 0 open. Paper and real: no scored trades. All-time paper +97.83 CAD over 49; real -24.61 CAD over 2. Questrade still signed out.",
+      "status": "Week of Dec 28-Jan 1: 0 ideas logged, 0 open. Paper and real: no scored trades. All-time paper +97.83 CAD over 49; real -24.61 CAD over 2. Questrade still signed out.",
       "pnlToday": 0,
       "pnlWeek": 0,
       "pnlAllTime": 0,
@@ -184,9 +184,9 @@
       "tradesWeek": 0,
       "tradesAllTime": 0,
       "activity": {
-        "now": "Week 52 scorecard posted",
-        "detail": "Week of Dec 21-25: 0 ideas logged, 0 open. Paper and real: no scored trades. All-time paper +97.83 CAD over 49; real -24.61 CAD over 2. Questrade still signed out.",
-        "since": "2026-12-25T17:15:08-05:00",
+        "now": "Week 53 scorecard posted",
+        "detail": "Week of Dec 28-Jan 1: 0 ideas logged, 0 open. Paper and real: no scored trades. All-time paper +97.83 CAD over 49; real -24.61 CAD over 2. Questrade still signed out.",
+        "since": "2027-01-01T17:08:27-05:00",
         "state": "done",
         "next": "Log Wed ideas on time",
         "log": [
@@ -747,7 +747,7 @@
   "paper": {
     "currency": "CAD",
     "basis": "net of fees, resolved ideas only",
-    "updated": "2026-12-25T17:14:54-05:00",
+    "updated": "2027-01-01T17:08:24-05:00",
     "ideasLogged": 53,
     "byDate": {
       "2026-11-02": {
@@ -895,7 +895,7 @@
   "watchlist": [],
   "watchlistUpdated": "2026-12-02T08:58:35-05:00",
   "scorecard": {
-    "updated": "2026-12-25T17:14:54-05:00",
+    "updated": "2027-01-01T17:08:24-05:00",
     "currency": "CAD",
     "basis": "net of Questrade fees (data.json fees); R = P&L / planned risk",
     "week": {
@@ -908,10 +908,10 @@
       "real": {
         "trades": 0
       },
-      "label": "2026-W52",
-      "from": "2026-12-21",
-      "to": "2026-12-27",
-      "title": "Week of Dec 21 - Dec 25, 2026"
+      "label": "2026-W53",
+      "from": "2026-12-28",
+      "to": "2027-01-03",
+      "title": "Week of Dec 28 - Jan 1, 2027"
     },
     "allTime": {
       "ideas": 53,
